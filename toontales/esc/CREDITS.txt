@@ -8,3 +8,4 @@
 - [5-177614-A.ogg]: clip derived from 02 Cat Miauing (http://www.freesound.org/people/aminut/sounds/177614/) by aminut [CC0]
 - [5-233160-A.ogg]: clip derived from Rooster - Crow 2 - 96kHz.wav (http://www.freesound.org/people/JarredGibb/sounds/233160/) by JarredGibb [CC0]
 - [5-256452-A.ogg]: clip derived from Cat meow (http://www.freesound.org/people/philsapphire/sounds/256452/) by philsapphire [CC0]
+- [4-133047-A.ogg]: clip derived from MAD CAT !.wav (http://www.freesound.org/people/temawas/sounds/133047/) by temawas [CC0]

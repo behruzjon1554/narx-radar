@@ -1,4 +1,7 @@
 node_modules/
-fr/
+fr*/
 st/
-a.wav
+a*.wav
+*.jpg
+package-lock.json
+__pycache__/
