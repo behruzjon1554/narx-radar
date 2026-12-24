@@ -14,7 +14,10 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 - So'zsiz multik, hayvonlarning tabiiy ovozlari (faqat CC0), samimiy harakatlar, 25-28 soniya, 1080x1920.
 - Birinchi 2 soniyada voqea boshlanadi, oxirida keyingi qismga ulanadigan qiziq yakun.
 - Har qismda yangi voqea, joy yoki hazil bo'ladi: qolipdagi takror video qilinmaydi.
-- Bolalarga mos: zo'ravonlik, qattiq qo'rqinch yo'q. "Made for kids" belgisi qo'yiladi.
+- Bolalarga mos: zo'ravonlik, qattiq qo'rqinch yo'q.
+- Auditoriya belgisi videoning haqiqiy mo'ljaliga qarab: Egg Thief seriali va oson o'yinlar "Made for kids" (true);
+  yoshlar va kattalar uchun yasalgan qiyin diqqat sinovlari umumiy auditoriya (false). Faqat ko'proq ko'rish uchun
+  bolalar videosiga false qo'yilmaydi. 18+ cheklovi hech qachon qo'yilmaydi.
 - Sarlavhada Roblox nomi, begona qahramon yoki logotip ishlatilmaydi.
 - Chiqarishdan oldin: kadrlar varag'i ko'riladi, qora/jim joylar va ovoz balandligi (-15 LUFS, cho'qqi < -1 dB) tekshiriladi.
 
@@ -32,15 +35,16 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 |---|---|---|---|
 | 1 | Oltin tuxum | 23-dek | chiqqan |
 | 2 | Ulkan xo'roz | 24-dek | yuklandi (gcypPy0yoso), 21:00 da ochiladi |
-| 3 | Pufak ajdarcha | 25-dek | tayyor, alohida ish yuklaydi (13:10) |
-| O'yin 1 | Follow the GOLDEN EGG (`episodes/follow-the-egg.mp4`) | 26-dek | tayyor |
+| O'yin 2 | Focus Test, 3 daraja (`episodes/focus-test.mp4`), **umumiy auditoriya** | 25-dek | tayyor, alohida ish yuklaydi (13:10) |
+| 3 | Pufak ajdarcha (`episodes/egg-thief-ep3.mp4`) | 26-dek | tayyor |
 | 4 | Muzli obby va ayyor pingvin | 27-dek | tayyor (`episodes/egg-thief-ep4.mp4`) |
 | 5 | Ajdarcha birinchi marta uchadi (sharshara chetidan, muz bo'lagidagi hammani qutqaradi) | 28-dek | yasash kerak |
 | 6 | Tuxum o'g'risi endi boshqa | 29-dek | yasash kerak |
 | 7 | Suv osti sarguzashti | 30-dek | yasash kerak |
 | 8 | Yangi yil kechasi | 31-dek | yasash kerak |
 | **Uzun 1** | 1-7-qismlar bitta multikda (16:9) | 1-yan | yasash kerak |
-| keyin | Ko'proq ko'rilgan format: yangi qism yoki yangi o'yin | 2-yan dan | natijaga qarab |
+| O'yin 1 | Follow the GOLDEN EGG, oson (`episodes/follow-the-egg.mp4`), bolalar uchun | 2-yan | tayyor |
+| keyin | Ko'proq ko'rilgan format: yangi qism yoki yangi o'yin | 3-yan dan | natijaga qarab |
 
 Tartib va vaqtni o'zgartirish mumkin (foydalanuvchi 24-dek ruxsat bergan): raqamlarga qarab format, mavzu
 va soat tanlanadi, nima o'zgargani va sababi hisobotda yoziladi.
