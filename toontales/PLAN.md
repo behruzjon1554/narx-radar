@@ -2,6 +2,14 @@
 
 Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik limit: 1 ta).
 
+## Maqsad
+- Kanalni shoshilmasdan, sifatli o'stirish. Birinchi bosqich: 1000 obunachi.
+- Har kuni 1 ta Shorts, har 7 tadan keyin 1 ta uzun video (tomosha soatlari uchun).
+- YouTube hamkorlik dasturi ochilganda shartlarga tayyor turish. Yolg'on ma'lumot va sotib olingan ko'rishlar yo'q.
+- Pul sarflanmaydi: pullik tarif olinmaydi.
+- 30-qismdan keyin to'liq natija ko'riladi va davom etish-etmaslik hal qilinadi.
+- Yasash, yuklash va tahlil mustaqil bajariladi, natija har kuni qisqa xabarda yoziladi, muammo darhol aytiladi.
+
 ## Qoidalar
 - So'zsiz multik, hayvonlarning tabiiy ovozlari (faqat CC0), samimiy harakatlar, 25-28 soniya, 1080x1920.
 - Birinchi 2 soniyada voqea boshlanadi, oxirida keyingi qismga ulanadigan qiziq yakun.
@@ -37,3 +45,4 @@ uzun video kuni Shorts chiqmaydi.
 | Sana | Kuzatuv | Xulosa |
 |---|---|---|
 | 24-dek | 1-qism: 9,5 soatda 498 ko'rish, 7 layk, 1 obunachi | Davom etamiz |
+| 24-dek | 1-qism 09:45 da: 544 ko'rish (oxirgi 30 daqiqada +46), 7 layk | Tarqalish davom etyapti |
