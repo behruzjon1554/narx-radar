@@ -24,8 +24,8 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 | 1 | Oltin tuxum | 23-dek | chiqqan |
 | 2 | Ulkan xo'roz | 24-dek | tayyor |
 | 3 | Pufak ajdarcha | 25-dek | tayyor |
-| 4 | Muzli obby va ayyor pingvin | 26-dek | yasash kerak |
-| 5 | Ajdarcha birinchi marta uchadi | 27-dek | yasash kerak |
+| 4 | Muzli obby va ayyor pingvin | 26-dek | tayyor (`episodes/egg-thief-ep4.mp4`) |
+| 5 | Ajdarcha birinchi marta uchadi (sharshara chetidan, muz bo'lagidagi hammani qutqaradi) | 27-dek | yasash kerak |
 | 6 | Tuxum o'g'risi endi boshqa | 28-dek | yasash kerak |
 | 7 | Suv osti sarguzashti | 29-dek | yasash kerak |
 | **Uzun 1** | 1-7-qismlar bitta multikda (16:9) | 30-dek | yasash kerak |
