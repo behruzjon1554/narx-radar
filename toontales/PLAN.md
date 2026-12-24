@@ -22,7 +22,7 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 | Qism | Mavzu | Sana | Holat |
 |---|---|---|---|
 | 1 | Oltin tuxum | 23-dek | chiqqan |
-| 2 | Ulkan xo'roz | 24-dek | tayyor |
+| 2 | Ulkan xo'roz | 24-dek | yuklandi (gcypPy0yoso), 21:00 da ochiladi |
 | 3 | Pufak ajdarcha | 25-dek | tayyor |
 | 4 | Muzli obby va ayyor pingvin | 26-dek | tayyor (`episodes/egg-thief-ep4.mp4`) |
 | 5 | Ajdarcha birinchi marta uchadi (sharshara chetidan, muz bo'lagidagi hammani qutqaradi) | 27-dek | yasash kerak |
@@ -46,3 +46,4 @@ uzun video kuni Shorts chiqmaydi.
 |---|---|---|
 | 24-dek | 1-qism: 9,5 soatda 498 ko'rish, 7 layk, 1 obunachi | Davom etamiz |
 | 24-dek | 1-qism 09:45 da: 544 ko'rish (oxirgi 30 daqiqada +46), 7 layk | Tarqalish davom etyapti |
+| 24-dek | 1-qism 13:25 da: 682 ko'rish, 6 layk, 1 obunachi. Ko'rish davomiyligi va davlatlar hali chiqmagan | Tezlik sekinlashdi (soatiga ~92 dan ~40 ga). 2-qism bilan solishtiriladi |
