@@ -32,17 +32,21 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 |---|---|---|---|
 | 1 | Oltin tuxum | 23-dek | chiqqan |
 | 2 | Ulkan xo'roz | 24-dek | yuklandi (gcypPy0yoso), 21:00 da ochiladi |
-| 3 | Pufak ajdarcha | 25-dek | tayyor |
-| 4 | Muzli obby va ayyor pingvin | 26-dek | tayyor (`episodes/egg-thief-ep4.mp4`) |
-| 5 | Ajdarcha birinchi marta uchadi (sharshara chetidan, muz bo'lagidagi hammani qutqaradi) | 27-dek | yasash kerak |
-| 6 | Tuxum o'g'risi endi boshqa | 28-dek | yasash kerak |
-| 7 | Suv osti sarguzashti | 29-dek | yasash kerak |
-| **Uzun 1** | 1-7-qismlar bitta multikda (16:9) | 30-dek | yasash kerak |
+| 3 | Pufak ajdarcha | 25-dek | tayyor, alohida ish yuklaydi (13:10) |
+| O'yin 1 | Follow the GOLDEN EGG (`episodes/follow-the-egg.mp4`) | 26-dek | tayyor |
+| 4 | Muzli obby va ayyor pingvin | 27-dek | tayyor (`episodes/egg-thief-ep4.mp4`) |
+| 5 | Ajdarcha birinchi marta uchadi (sharshara chetidan, muz bo'lagidagi hammani qutqaradi) | 28-dek | yasash kerak |
+| 6 | Tuxum o'g'risi endi boshqa | 29-dek | yasash kerak |
+| 7 | Suv osti sarguzashti | 30-dek | yasash kerak |
 | 8 | Yangi yil kechasi | 31-dek | yasash kerak |
-| 9 | Eng ko'p ko'rilgan mavzuning davomi | 1-yan | yasash kerak |
+| **Uzun 1** | 1-7-qismlar bitta multikda (16:9) | 1-yan | yasash kerak |
+| keyin | Ko'proq ko'rilgan format: yangi qism yoki yangi o'yin | 2-yan dan | natijaga qarab |
+
+Tartib va vaqtni o'zgartirish mumkin (foydalanuvchi 24-dek ruxsat bergan): raqamlarga qarab format, mavzu
+va soat tanlanadi, nima o'zgargani va sababi hisobotda yoziladi.
 
 ## Uzun video (har 7 ta qismdan keyin)
-Tartib: 7 kun 7 ta Shorts, 8-kuni uzun video, keyin yana boshidan. Kuniga 1 ta yuklash limiti sabab
+Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yinlar hisobga kirmaydi). Kuniga 1 ta yuklash limiti sabab
 uzun video kuni Shorts chiqmaydi.
 - Qismlar `WIDE=1` bilan 1920x1080 da qayta chiqariladi (`wideN/`), vertikal video ishlatilmaydi.
 - "EPISODE" va "TO BE CONTINUED" yozuvlari olib tashlanadi, qismlar uzluksiz bitta voqea bo'lib ulanadi.
