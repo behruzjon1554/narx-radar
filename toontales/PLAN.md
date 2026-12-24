@@ -18,6 +18,15 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 - Sarlavhada Roblox nomi, begona qahramon yoki logotip ishlatilmaydi.
 - Chiqarishdan oldin: kadrlar varag'i ko'riladi, qora/jim joylar va ovoz balandligi (-15 LUFS, cho'qqi < -1 dB) tekshiriladi.
 
+- Shorts boshida katta "EGG THIEF / EPISODE N" yozuvi qo'yilmaydi: harakat birinchi kadrdan ko'rinadi.
+- Sarlavha (hamma videoda) yangi tomoshabinga ham tushunarli bo'ladi, qism raqami sarlavhada emas, tavsifda yoziladi.
+- Har bir qism oldingilarini ko'rmagan odamga ham tushunarli bo'lishi kerak.
+
+## Sinov: o'yin formati
+`epgame1.js`, `audiogame1.py` -> `episodes/follow-the-egg.mp4` (13,6 soniya, oxiri boshiga ulanadi, to'g'ri javob C).
+Sarlavha: "Follow the GOLDEN EGG! Can You Find It? 🥚👀 #shorts". Yuklashdan oldin kanalda yo'qligini tekshirish kerak:
+foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kirmaydi. Natijasi oddiy qismlar bilan solishtiriladi.
+
 ## Navbat
 | Qism | Mavzu | Sana | Holat |
 |---|---|---|---|
@@ -47,3 +56,4 @@ uzun video kuni Shorts chiqmaydi.
 | 24-dek | 1-qism: 9,5 soatda 498 ko'rish, 7 layk, 1 obunachi | Davom etamiz |
 | 24-dek | 1-qism 09:45 da: 544 ko'rish (oxirgi 30 daqiqada +46), 7 layk | Tarqalish davom etyapti |
 | 24-dek | 1-qism 13:25 da: 682 ko'rish, 6 layk, 1 obunachi. Ko'rish davomiyligi va davlatlar hali chiqmagan | Tezlik sekinlashdi (soatiga ~92 dan ~40 ga). 2-qism bilan solishtiriladi |
+| 24-dek | 1-qism 22:54 da: 1080 ko'rish, 8 layk. 2-qism 20:21 da ochilgan, 23:35 da hali 0 | YouTube 21-dekabrda Shorts 0 ko'rsatish nosozligini tan olgan. Ertaga qayta tekshiriladi, o'chirib qayta yuklanmaydi |

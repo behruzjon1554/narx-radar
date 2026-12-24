@@ -147,7 +147,6 @@ function draw(t){
  }
  snowP.forEach((s,i)=>{s.visible=!!snowC&&i<110*(snowC?snowC[3]:0);if(!snowC)return;const f=((s.u[1]+t*.16*s.u[3])%1);s.position.set(snowC[0]+(s.u[0]-.5)*17+Math.sin(t*1.5+i)*.4,snowC[1]+7-f*13,snowC[2]+(s.u[2]-.5)*13);if(snowC[1]<10&&s.position.y<-.4&&t<22.5)s.visible=false;if(s.position.distanceTo(cam.position)<4)s.visible=false});
  sky.position.copy(cam.position);R.render(S,cam);cx.drawImage(R.domElement,0,0);
- if(t<1.95){const k=lerp(.8,1,back(t,0,.3)),a=1-sg(t,1.78,1.95);txt('EGG THIEF',300,132,a,k);txt('EPISODE 4',400,62,a,k)}
  if(t>26.55)txt('TO BE CONTINUED…',330,96,1,lerp(.6,1,back(t,26.55,26.8)));
 }
 function chickOn(){cat.updateMatrixWorld(true);chick.position.copy(cat.head.localToWorld(V(0,1.0,.02)));chick.rotation.copy(cat.rotation);face(chick,{open:1.3,pupil:.55});chick.arms.forEach((a,i)=>a.rotation.z=(i?1:-1)*1.2)}

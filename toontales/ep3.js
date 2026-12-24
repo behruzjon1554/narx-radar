@@ -130,7 +130,6 @@ function draw(t){
    for(const c of[cat,hen,drg,chick])c.rotation.y=3.0;look(DX,.75,11.8,DX,9.0,0,66);shake(f>0?.03+f*.05:0,t);light(DX,16,95)}
  }
  sky.position.copy(cam.position);R.render(S,cam);cx.drawImage(R.domElement,0,0);
- if(t<2.0){const k=lerp(.8,1,back(t,0,.3)),a=1-sg(t,1.8,2.0);txt('EGG THIEF',300,132,a,k);txt('EPISODE 3',400,62,a,k)}
  if(t>26.55)txt('TO BE CONTINUED…',1640,96,1,lerp(.6,1,back(t,26.55,26.8)));
 }
 window.EV={END};window.frame=t=>{draw(t);return out.toDataURL('image/jpeg',.94)};
