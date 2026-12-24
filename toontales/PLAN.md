@@ -20,8 +20,18 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 | 5 | Ajdarcha birinchi marta uchadi | 27-dek | yasash kerak |
 | 6 | Tuxum o'g'risi endi boshqa | 28-dek | yasash kerak |
 | 7 | Suv osti sarguzashti | 29-dek | yasash kerak |
-| 8 | Eng ko'p ko'rilgan mavzuning davomi | 30-dek | yasash kerak |
-| 9 | Yangi yil kechasi | 31-dek | yasash kerak |
+| **Uzun 1** | 1-7-qismlar bitta multikda (16:9) | 30-dek | yasash kerak |
+| 8 | Yangi yil kechasi | 31-dek | yasash kerak |
+| 9 | Eng ko'p ko'rilgan mavzuning davomi | 1-yan | yasash kerak |
+
+## Uzun video (har 7 ta qismdan keyin)
+Tartib: 7 kun 7 ta Shorts, 8-kuni uzun video, keyin yana boshidan. Kuniga 1 ta yuklash limiti sabab
+uzun video kuni Shorts chiqmaydi.
+- Qismlar `WIDE=1` bilan 1920x1080 da qayta chiqariladi (`wideN/`), vertikal video ishlatilmaydi.
+- "EPISODE" va "TO BE CONTINUED" yozuvlari olib tashlanadi, qismlar uzluksiz bitta voqea bo'lib ulanadi.
+- Boshida 10-15 soniya eng qiziq lahzalar, qismlar orasida yangi 5-10 soniyalik bog'lovchi sahnalar,
+  oxirida yangi yakun bo'ladi: shunchaki takror yig'ma emas. Davomiyligi 3 daqiqadan uzun.
+- Hajmi 100 MB dan kichik (kerak bo'lsa CRF 21-23). Sarlavhada #shorts yozilmaydi. Tavsifda vaqt belgilari bo'ladi.
 
 ## Tahlil
 | Sana | Kuzatuv | Xulosa |

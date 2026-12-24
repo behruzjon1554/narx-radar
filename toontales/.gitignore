@@ -5,3 +5,5 @@ a*.wav
 *.jpg
 package-lock.json
 __pycache__/
+wide*/
+stw/
