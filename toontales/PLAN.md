@@ -79,3 +79,4 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 25-dek | 13:25: ulagichda 1-qism 1089, 2-qism 3; Studio'da jami 1203 | 3-, 4-qismlar 17-18 s ga kesildi, 5-qism 20 s qilib yasaldi. Bugungi Focus Test bilan solishtiriladi |
 | 25-dek | Focus Test 15:02 da ochildi. Kuniga 2 ta videoga o'tish rejalashtirildi (ikkinchisi Buffer ulangach) | Natija 26-dek tekshiriladi |
 | 25-dek | Focus Test: 12 daqiqada 122 ko'rish (2-qism 19 soatda 3). 1-qism 1191 | Tarqalish tiklandi, umumiy auditoriya formati yaxshi boshladi. Ertaga 24 soatlik natija qaraladi |
+| 25-dek | 20:52 (ulagich, 20:12 dan beri o'zgarmagan, kechikish bo'lishi mumkin): Focus Test 1065 (17:44 gacha ~280/soat, keyin ~125/soat), 1-qism 1194, 2-qism 3, poyga (XbPLyHiwCxQ, 20:01) 0. Layk 0,3% va 0,75%, 1 obunachi, 0 izoh | Obuna bo'lishga sabab yo'q. Keyingi diqqat sinovi oxirida davomi va'da qilinadi (4-daraja), natija solishtiriladi |
