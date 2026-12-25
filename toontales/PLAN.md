@@ -11,7 +11,9 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 - Yasash, yuklash va tahlil mustaqil bajariladi, natija har kuni qisqa xabarda yoziladi, muammo darhol aytiladi.
 
 ## Qoidalar
-- So'zsiz multik, hayvonlarning tabiiy ovozlari (faqat CC0), samimiy harakatlar, 25-28 soniya, 1080x1920.
+- So'zsiz multik, hayvonlarning tabiiy ovozlari (faqat CC0), samimiy harakatlar, 1080x1920.
+- Shorts uzunligi 15-20 soniya: to'liq qism (25-28 s) yasaladi, Shorts uchun `cut.py` bilan tez variantga kesiladi.
+  To'liq varianti uzun video uchun saqlanadi. Sekin va takror joylar, kutish lahzalari kesiladi.
 - Birinchi 2 soniyada voqea boshlanadi, oxirida keyingi qismga ulanadigan qiziq yakun.
 - Har qismda yangi voqea, joy yoki hazil bo'ladi: qolipdagi takror video qilinmaydi.
 - Bolalarga mos: zo'ravonlik, qattiq qo'rqinch yo'q.
@@ -35,9 +37,9 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 |---|---|---|---|
 | 1 | Oltin tuxum | 23-dek | chiqqan |
 | 2 | Ulkan xo'roz | 24-dek | yuklandi (gcypPy0yoso), 21:00 da ochiladi |
-| O'yin 2 | Focus Test, 3 daraja (`episodes/focus-test.mp4`), **umumiy auditoriya** | 25-dek | tayyor, alohida ish yuklaydi (13:10) |
-| 3 | Pufak ajdarcha (`episodes/egg-thief-ep3.mp4`) | 26-dek | tayyor |
-| 4 | Muzli obby va ayyor pingvin | 27-dek | tayyor (`episodes/egg-thief-ep4.mp4`) |
+| O'yin 2 | Focus Test, 3 daraja (`episodes/focus-test.mp4`), **umumiy auditoriya** | 25-dek | yuklandi (JSgoMLs-v7s), 21:00 da ochiladi |
+| 3 | Pufak ajdarcha, qisqa variant (`episodes/egg-thief-ep3-short.mp4`, 17 s) | 26-dek | tayyor (foydalanuvchi 25-dek o'zi yuklagan bo'lishi mumkin, tekshirilsin) |
+| 4 | Muzli obby va ayyor pingvin | 27-dek | tayyor (`episodes/egg-thief-ep4.mp4`), avval 15-20 s ga kesilsin |
 | 5 | Ajdarcha birinchi marta uchadi (sharshara chetidan, muz bo'lagidagi hammani qutqaradi) | 28-dek | yasash kerak |
 | 6 | Tuxum o'g'risi endi boshqa | 29-dek | yasash kerak |
 | 7 | Suv osti sarguzashti | 30-dek | yasash kerak |
@@ -65,3 +67,6 @@ uzun video kuni Shorts chiqmaydi.
 | 24-dek | 1-qism 09:45 da: 544 ko'rish (oxirgi 30 daqiqada +46), 7 layk | Tarqalish davom etyapti |
 | 24-dek | 1-qism 13:25 da: 682 ko'rish, 6 layk, 1 obunachi. Ko'rish davomiyligi va davlatlar hali chiqmagan | Tezlik sekinlashdi (soatiga ~92 dan ~40 ga). 2-qism bilan solishtiriladi |
 | 24-dek | 1-qism 22:54 da: 1080 ko'rish, 8 layk. 2-qism 20:21 da ochilgan, 23:35 da hali 0 | YouTube 21-dekabrda Shorts 0 ko'rsatish nosozligini tan olgan. Ertaga qayta tekshiriladi, o'chirib qayta yuklanmaydi |
+| 25-dek | Studio (48 soat): 1203 ko'rish. 1-qism chiqqanidan ~17 soat o'tib (24-dek ~16:00) tarqalish keskin to'xtagan, ~18 soat deyarli 0, 25-dek ~11:00 dan yana boshlangan. 2-qism aynan shu to'xtash paytida ochilgan: 2-3 ko'rish | To'xtash butun kanalga tegishli ko'rinadi, 2-qismning sifatidan emas |
+| 25-dek | Yosh: 25-34 55,5%, 35-44 33,3%, 18-24 11,3%. Qurilma (tomosha vaqti): mobil 78,6%, TV 15,2% (birga tomosha 1,55), planshet 5,4% | Kattalar akkauntlari ustun. Umumiy auditoriya formati va TV uchun uzun video muhim |
+| 25-dek | Tomosha vaqti ~2,1 soat / 875 ko'rish = ~8,6 s, 26 s videoning uchdan biri | Zaif joy: ushlab qolish. Shorts 15-20 s ga qisqartiriladi |
