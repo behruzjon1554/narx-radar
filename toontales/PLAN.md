@@ -34,18 +34,20 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 
 ## Navbat: kuniga 2 ta video, har xil mavzuda (foydalanuvchi 25-dek so'ragan)
 - **A o'rin, 21:00:** Egg Thief seriali. Windsor.ai orqali (kuniga 1 ta limit, 13:00 da yangilanadi).
-- **B o'rin, 17:00:** boshqa mavzu (o'yin, poyga, diqqat sinovi). Buffer ulagichi orqali, u ulangan bo'lsa.
-- Buffer ulanmagan bo'lsa kuniga 1 ta chiqadi: statistikada yaxshiroq ketayotgan tur birinchi bo'ladi, qolgani navbatda kutadi.
+- **B o'rin, 17:00:** boshqa mavzu (o'yin, poyga, diqqat sinovi). Buffer ulagichi orqali (25-dek ulandi, bepul tarif: navbatda 10 tagacha).
+  Kanal `6b2e425b01be4a856cf0f954`, tashkilot `6b2e41a21fe0fd79cf7c97a0`. `upload_asset` (url) -> `create_post`
+  (`customScheduled`, youtube: type short, title, categoryId, madeForKids). Pullik kredit olinmaydi.
+- Buffer uzilib qolsa kuniga 1 ta chiqadi: statistikada yaxshiroq ketayotgan tur birinchi bo'ladi, qolgani navbatda kutadi.
   Windsor limitini boshqa yo'l bilan aylanib o'tish yo'q, pullik tarif olinmaydi.
 
 | Sana | A: serial | B: boshqa mavzu |
 |---|---|---|
 | 23-dek | 1 Oltin tuxum, chiqqan | |
 | 24-dek | 2 Ulkan xo'roz, chiqqan | |
-| 25-dek | | Focus Test, chiqqan (JSgoMLs-v7s, 15:02 da qo'lda ochildi, umumiy auditoriya) |
-| 26-dek | 3 Pufak ajdarcha `egg-thief-ep3-short.mp4` tayyor (foydalanuvchi 25-dek o'zi yuklagan bo'lishi mumkin) | Kim yutadi? poyga `who-wins.mp4` tayyor |
-| 27-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | Follow the GOLDEN EGG `follow-the-egg.mp4` tayyor |
-| 28-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi: qaysi ko'prik mustahkam? (tanlash o'yini) |
+| 25-dek | | Focus Test, chiqqan (JSgoMLs-v7s, 15:02, umumiy auditoriya); Kim yutadi? poyga, Buffer 20:00 (6b2e42872b0a871074c3d546) |
+| 26-dek | 3 Pufak ajdarcha `egg-thief-ep3-short.mp4` tayyor (foydalanuvchi 25-dek o'zi yuklagan bo'lishi mumkin) | Follow the GOLDEN EGG, Buffer 17:00 ga qo'yilgan |
+| 27-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | yangi: qaysi ko'prik mustahkam? (tanlash o'yini) |
+| 28-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi: natijaga qarab (yashirin narsani top yoki kim kuchli?) |
 | 29-dek | 6 Yangi o'g'ri: yenot, mushuk detektiv (`Raccoon()` ep5.js da) | yangi: diqqat sinovi 2 (umumiy auditoriya) |
 | 30-dek | 7 Suv osti sarguzashti | yangi: poyga 2, boshqa trassa va boshqa g'olib |
 | 31-dek | 8 Yangi yil kechasi | yangi: mushak va hayvonlar, yil yakuni |
@@ -76,3 +78,4 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 25-dek | Tomosha vaqti ~2,1 soat / 875 ko'rish = ~8,6 s, 26 s videoning uchdan biri | Zaif joy: ushlab qolish. Shorts 15-20 s ga qisqartiriladi |
 | 25-dek | 13:25: ulagichda 1-qism 1089, 2-qism 3; Studio'da jami 1203 | 3-, 4-qismlar 17-18 s ga kesildi, 5-qism 20 s qilib yasaldi. Bugungi Focus Test bilan solishtiriladi |
 | 25-dek | Focus Test 15:02 da ochildi. Kuniga 2 ta videoga o'tish rejalashtirildi (ikkinchisi Buffer ulangach) | Natija 26-dek tekshiriladi |
+| 25-dek | Focus Test: 12 daqiqada 122 ko'rish (2-qism 19 soatda 3). 1-qism 1191 | Tarqalish tiklandi, umumiy auditoriya formati yaxshi boshladi. Ertaga 24 soatlik natija qaraladi |
