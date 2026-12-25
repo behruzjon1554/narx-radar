@@ -25,3 +25,8 @@ EP=2 ./stills.sh 0.1 5 12 20                                   # sinov kadrlari 
 for k in 0 1 2 3; do EP=2 node render.js full $k & done; wait  # kadrlar -> fr2/
 python3 audio2.py                                              # -> a2.wav
 ```
+
+- `iceworld.js` - muzli dunyo va qahramonlar (ajdarcha, pingvinlar). `epN.js` ichida `//@include iceworld.js` bilan ulanadi.
+- `cut.py` - tayyor qismni Shorts uchun qisqartirish: `python3 cut.py 4 "0.35-1.95,2.3-3.3" chiqish.mp4`
+- `epgameN.js`, `audiogameN.py` - o'yin videolari (`EP=game2`).
+- `WIDE=1` - 1920x1080, uzun video uchun.

@@ -39,9 +39,9 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 2 | Ulkan xo'roz | 24-dek | yuklandi (gcypPy0yoso), 21:00 da ochiladi |
 | O'yin 2 | Focus Test, 3 daraja (`episodes/focus-test.mp4`), **umumiy auditoriya** | 25-dek | yuklandi (JSgoMLs-v7s), 21:00 da ochiladi |
 | 3 | Pufak ajdarcha, qisqa variant (`episodes/egg-thief-ep3-short.mp4`, 17 s) | 26-dek | tayyor (foydalanuvchi 25-dek o'zi yuklagan bo'lishi mumkin, tekshirilsin) |
-| 4 | Muzli obby va ayyor pingvin | 27-dek | tayyor (`episodes/egg-thief-ep4.mp4`), avval 15-20 s ga kesilsin |
-| 5 | Ajdarcha birinchi marta uchadi (sharshara chetidan, muz bo'lagidagi hammani qutqaradi) | 28-dek | yasash kerak |
-| 6 | Tuxum o'g'risi endi boshqa | 29-dek | yasash kerak |
+| 4 | Ayyor pingvin, qisqa variant (`episodes/egg-thief-ep4-short.mp4`, 18 s) | 27-dek | tayyor |
+| 5 | Ajdarchaning birinchi parvozi (`episodes/egg-thief-ep5.mp4`, 20 s) | 28-dek | tayyor |
+| 6 | Yangi o'g'ri: yenot tuxumlarni o'g'irlaydi, mushuk detektiv bo'ladi (`Raccoon()` ep5.js da) | 29-dek | yasash kerak |
 | 7 | Suv osti sarguzashti | 30-dek | yasash kerak |
 | 8 | Yangi yil kechasi | 31-dek | yasash kerak |
 | **Uzun 1** | 1-7-qismlar bitta multikda (16:9) | 1-yan | yasash kerak |
@@ -70,3 +70,4 @@ uzun video kuni Shorts chiqmaydi.
 | 25-dek | Studio (48 soat): 1203 ko'rish. 1-qism chiqqanidan ~17 soat o'tib (24-dek ~16:00) tarqalish keskin to'xtagan, ~18 soat deyarli 0, 25-dek ~11:00 dan yana boshlangan. 2-qism aynan shu to'xtash paytida ochilgan: 2-3 ko'rish | To'xtash butun kanalga tegishli ko'rinadi, 2-qismning sifatidan emas |
 | 25-dek | Yosh: 25-34 55,5%, 35-44 33,3%, 18-24 11,3%. Qurilma (tomosha vaqti): mobil 78,6%, TV 15,2% (birga tomosha 1,55), planshet 5,4% | Kattalar akkauntlari ustun. Umumiy auditoriya formati va TV uchun uzun video muhim |
 | 25-dek | Tomosha vaqti ~2,1 soat / 875 ko'rish = ~8,6 s, 26 s videoning uchdan biri | Zaif joy: ushlab qolish. Shorts 15-20 s ga qisqartiriladi |
+| 25-dek | 13:25: ulagichda 1-qism 1089, 2-qism 3; Studio'da jami 1203 | 3-, 4-qismlar 17-18 s ga kesildi, 5-qism 20 s qilib yasaldi. Bugungi Focus Test bilan solishtiriladi |
