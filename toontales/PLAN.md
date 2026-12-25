@@ -32,28 +32,32 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 Sarlavha: "Follow the GOLDEN EGG! Can You Find It? 🥚👀 #shorts". Yuklashdan oldin kanalda yo'qligini tekshirish kerak:
 foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kirmaydi. Natijasi oddiy qismlar bilan solishtiriladi.
 
-## Navbat
-| Qism | Mavzu | Sana | Holat |
-|---|---|---|---|
-| 1 | Oltin tuxum | 23-dek | chiqqan |
-| 2 | Ulkan xo'roz | 24-dek | yuklandi (gcypPy0yoso), 21:00 da ochiladi |
-| O'yin 2 | Focus Test, 3 daraja (`episodes/focus-test.mp4`), **umumiy auditoriya** | 25-dek | yuklandi (JSgoMLs-v7s), 21:00 da ochiladi |
-| 3 | Pufak ajdarcha, qisqa variant (`episodes/egg-thief-ep3-short.mp4`, 17 s) | 26-dek | tayyor (foydalanuvchi 25-dek o'zi yuklagan bo'lishi mumkin, tekshirilsin) |
-| 4 | Ayyor pingvin, qisqa variant (`episodes/egg-thief-ep4-short.mp4`, 18 s) | 27-dek | tayyor |
-| 5 | Ajdarchaning birinchi parvozi (`episodes/egg-thief-ep5.mp4`, 20 s) | 28-dek | tayyor |
-| 6 | Yangi o'g'ri: yenot tuxumlarni o'g'irlaydi, mushuk detektiv bo'ladi (`Raccoon()` ep5.js da) | 29-dek | yasash kerak |
-| 7 | Suv osti sarguzashti | 30-dek | yasash kerak |
-| 8 | Yangi yil kechasi | 31-dek | yasash kerak |
-| **Uzun 1** | 1-7-qismlar bitta multikda (16:9) | 1-yan | yasash kerak |
-| O'yin 1 | Follow the GOLDEN EGG, oson (`episodes/follow-the-egg.mp4`), bolalar uchun | 2-yan | tayyor |
-| keyin | Ko'proq ko'rilgan format: yangi qism yoki yangi o'yin | 3-yan dan | natijaga qarab |
+## Navbat: kuniga 2 ta video, har xil mavzuda (foydalanuvchi 25-dek so'ragan)
+- **A o'rin, 21:00:** Egg Thief seriali. Windsor.ai orqali (kuniga 1 ta limit, 13:00 da yangilanadi).
+- **B o'rin, 17:00:** boshqa mavzu (o'yin, poyga, diqqat sinovi). Buffer ulagichi orqali, u ulangan bo'lsa.
+- Buffer ulanmagan bo'lsa kuniga 1 ta chiqadi: statistikada yaxshiroq ketayotgan tur birinchi bo'ladi, qolgani navbatda kutadi.
+  Windsor limitini boshqa yo'l bilan aylanib o'tish yo'q, pullik tarif olinmaydi.
+
+| Sana | A: serial | B: boshqa mavzu |
+|---|---|---|
+| 23-dek | 1 Oltin tuxum, chiqqan | |
+| 24-dek | 2 Ulkan xo'roz, chiqqan | |
+| 25-dek | | Focus Test, chiqqan (JSgoMLs-v7s, 15:02 da qo'lda ochildi, umumiy auditoriya) |
+| 26-dek | 3 Pufak ajdarcha `egg-thief-ep3-short.mp4` tayyor (foydalanuvchi 25-dek o'zi yuklagan bo'lishi mumkin) | Kim yutadi? poyga `who-wins.mp4` tayyor |
+| 27-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | Follow the GOLDEN EGG `follow-the-egg.mp4` tayyor |
+| 28-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi: qaysi ko'prik mustahkam? (tanlash o'yini) |
+| 29-dek | 6 Yangi o'g'ri: yenot, mushuk detektiv (`Raccoon()` ep5.js da) | yangi: diqqat sinovi 2 (umumiy auditoriya) |
+| 30-dek | 7 Suv osti sarguzashti | yangi: poyga 2, boshqa trassa va boshqa g'olib |
+| 31-dek | 8 Yangi yil kechasi | yangi: mushak va hayvonlar, yil yakuni |
+| 1-yan | **Uzun 1**: 1-7-qismlar bitta multikda (16:9) | natijaga qarab |
+
+"Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
 
 Tartib va vaqtni o'zgartirish mumkin (foydalanuvchi 24-dek ruxsat bergan): raqamlarga qarab format, mavzu
 va soat tanlanadi, nima o'zgargani va sababi hisobotda yoziladi.
 
 ## Uzun video (har 7 ta qismdan keyin)
-Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yinlar hisobga kirmaydi). Kuniga 1 ta yuklash limiti sabab
-uzun video kuni Shorts chiqmaydi.
+Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yinlar hisobga kirmaydi). Uzun video A o'rinni egallaydi.
 - Qismlar `WIDE=1` bilan 1920x1080 da qayta chiqariladi (`wideN/`), vertikal video ishlatilmaydi.
 - "EPISODE" va "TO BE CONTINUED" yozuvlari olib tashlanadi, qismlar uzluksiz bitta voqea bo'lib ulanadi.
 - Boshida 10-15 soniya eng qiziq lahzalar, qismlar orasida yangi 5-10 soniyalik bog'lovchi sahnalar,
@@ -71,3 +75,4 @@ uzun video kuni Shorts chiqmaydi.
 | 25-dek | Yosh: 25-34 55,5%, 35-44 33,3%, 18-24 11,3%. Qurilma (tomosha vaqti): mobil 78,6%, TV 15,2% (birga tomosha 1,55), planshet 5,4% | Kattalar akkauntlari ustun. Umumiy auditoriya formati va TV uchun uzun video muhim |
 | 25-dek | Tomosha vaqti ~2,1 soat / 875 ko'rish = ~8,6 s, 26 s videoning uchdan biri | Zaif joy: ushlab qolish. Shorts 15-20 s ga qisqartiriladi |
 | 25-dek | 13:25: ulagichda 1-qism 1089, 2-qism 3; Studio'da jami 1203 | 3-, 4-qismlar 17-18 s ga kesildi, 5-qism 20 s qilib yasaldi. Bugungi Focus Test bilan solishtiriladi |
+| 25-dek | Focus Test 15:02 da ochildi. Kuniga 2 ta videoga o'tish rejalashtirildi (ikkinchisi Buffer ulangach) | Natija 26-dek tekshiriladi |
