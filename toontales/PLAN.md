@@ -12,6 +12,7 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 
 ## Qoidalar
 - So'zsiz multik, hayvonlarning tabiiy ovozlari (faqat CC0), samimiy harakatlar, 1080x1920.
+- **Birinchi 0,5 soniyada** katta voqea bo'lishi shart (qulash, portlash, zarba). Tomoshabinlarning ~2/3 qismi shu paytda surib yuboradi.
 - Shorts uzunligi 15-20 soniya: to'liq qism (25-28 s) yasaladi, Shorts uchun `cut.py` bilan tez variantga kesiladi.
   To'liq varianti uzun video uchun saqlanadi. Sekin va takror joylar, kutish lahzalari kesiladi.
 - Birinchi 2 soniyada voqea boshlanadi, oxirida keyingi qismga ulanadigan qiziq yakun.
@@ -45,11 +46,11 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 23-dek | 1 Oltin tuxum, chiqqan | |
 | 24-dek | 2 Ulkan xo'roz, chiqqan | |
 | 25-dek | | Focus Test, chiqqan (JSgoMLs-v7s, 15:02, umumiy auditoriya); Kim yutadi? poyga, Buffer 20:00 (6b2e42872b0a871074c3d546) |
-| 26-dek | 3 Pufak ajdarcha `egg-thief-ep3-short.mp4` tayyor (foydalanuvchi 25-dek o'zi yuklagan bo'lishi mumkin) | Follow the GOLDEN EGG, Buffer 17:00 ga qo'yilgan |
-| 27-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | yangi: qaysi ko'prik mustahkam? (tanlash o'yini) |
-| 28-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi: natijaga qarab (yashirin narsani top yoki kim kuchli?) |
-| 29-dek | 6 Yangi o'g'ri: yenot, mushuk detektiv (`Raccoon()` ep5.js da) | yangi: diqqat sinovi 2 (umumiy auditoriya) |
-| 30-dek | 7 Suv osti sarguzashti | yangi: poyga 2, boshqa trassa va boshqa g'olib |
+| 26-dek | 3 Pufak ajdarcha, yuklandi (t906rbvQx1Y), 21:00 | Follow the GOLDEN EGG, Buffer 17:00 |
+| 27-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | Qaysi ko'prik mustahkam? `which-bridge.mp4`, Buffer 17:00 |
+| 28-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi: Focus Test 2 (umumiy auditoriya), oxirida 4-daraja va'da qilinadi |
+| 29-dek | 6 Yangi o'g'ri: yenot, mushuk detektiv (`Raccoon()` ep5.js da) | yangi: poyga 2, boshqa trassa va boshqa g'olib |
+| 30-dek | 7 Suv osti sarguzashti | yangi: kim kuchli? yoki yashirin narsani top |
 | 31-dek | 8 Yangi yil kechasi | yangi: mushak va hayvonlar, yil yakuni |
 | 1-yan | **Uzun 1**: 1-7-qismlar bitta multikda (16:9) | natijaga qarab |
 
@@ -80,3 +81,6 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 25-dek | Focus Test 15:02 da ochildi. Kuniga 2 ta videoga o'tish rejalashtirildi (ikkinchisi Buffer ulangach) | Natija 26-dek tekshiriladi |
 | 25-dek | Focus Test: 12 daqiqada 122 ko'rish (2-qism 19 soatda 3). 1-qism 1191 | Tarqalish tiklandi, umumiy auditoriya formati yaxshi boshladi. Ertaga 24 soatlik natija qaraladi |
 | 25-dek | 20:52 (ulagich, 20:12 dan beri o'zgarmagan, kechikish bo'lishi mumkin): Focus Test 1065 (17:44 gacha ~280/soat, keyin ~125/soat), 1-qism 1194, 2-qism 3, poyga (XbPLyHiwCxQ, 20:01) 0. Layk 0,3% va 0,75%, 1 obunachi, 0 izoh | Obuna bo'lishga sabab yo'q. Keyingi diqqat sinovi oxirida davomi va'da qilinadi (4-daraja), natija solishtiriladi |
+| 26-dek | 13:25: 1-qism 1197, Focus Test 1083 (22 soat, tunda to'xtagan), poyga 1168 (17 soat), 2-qism 5. Jami 3453, 16 layk, 2 obunachi | Uch xil mavzu ham ~1100-1200 da to'xtayapti: YouTube sinov partiyasidan o'tolmayapmiz |
+| 26-dek | 1-qism (YouTube Analytics): 875 ko'rishdan 303 tasi qiziqib qolgan (35%), qolganlar o'rtacha videoning 84% ini ko'rgan, 25 s | 25-dekdagi xulosa qisman noto'g'ri edi: muammo uzunlikda emas, **birinchi soniyada**. Boshlanish kuchaytiriladi |
+| 26-dek | Davlatlar (1-qism): Germaniya 114, Indoneziya 112, Hindiston 75, Braziliya 48, Filippin 48, Bangladesh 47, Meksika 38, AQSh 30, Peru 28 | So'zsiz format hamma joyda tushunarli. 17:00 Osiyo uchun, 21:00 Yevropa va Amerika uchun mos |
