@@ -51,10 +51,10 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 25-dek | | Focus Test, chiqqan (JSgoMLs-v7s, 15:02, umumiy auditoriya); Kim yutadi? poyga, Buffer 20:00 (6b2e42872b0a871074c3d546) |
 | 26-dek | 3 Pufak ajdarcha, chiqqan (t906rbvQx1Y; Studio'da 14:02 da qo'lda ochilgan) | Follow the GOLDEN EGG: Buffer kunlik limit xatosi bilan chiqmadi |
 | 27-dek | | Qaysi ko'prik mustahkam?, chiqqan 13:02 (bEoSDFji2pE), Windsor orqali darhol ochiq. Buffer 2 marta "unknown error" berdi |
-| 28-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | Follow the GOLDEN EGG, chiqqan 11:15 (nOn4HyOlrro), Buffer |
-| 29-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi: xotira sinovi "nima o'zgardi?" (umumiy auditoriya), oxirida davomi va'da qilinadi |
-| 30-dek | 6 Yangi o'g'ri: yenot, mushuk detektiv (`Raccoon()` ep5.js da) | yangi: poyga 2, boshqa trassa va boshqa g'olib |
-| 31-dek | 8 Yangi yil kechasi | 7 Suv osti sarguzashti |
+| 28-dek | **Uzun multfilm "Who Stole the Eggs?"** (Blender, `epmovie1.js`), render tugashi bilan Windsor orqali; foydalanuvchi 28-dek ruxsat berdi. Bugungi yagona Windsor yuklashi SHUNGA, pingvin emas | Follow the GOLDEN EGG, chiqqan 11:15 (nOn4HyOlrro), Buffer |
+| 29-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor (Windsor, 13:00 dan keyin) | **Don't Wake the Giant Rooster!** (Blender, `epshort1.js`), Buffer, 11:30 dan keyin |
+| 30-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi Blender Short: xotira sinovi "nima o'zgardi?" (umumiy auditoriya) |
+| 31-dek | Yangi yil kechasi (Blender) | poyga 2 (Blender) |
 | 1-yan | **Uzun 1**: 1-7-qismlar bitta multikda (16:9) | natijaga qarab |
 
 "Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
@@ -89,3 +89,4 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 26-dek | Davlatlar (1-qism): Germaniya 114, Indoneziya 112, Hindiston 75, Braziliya 48, Filippin 48, Bangladesh 47, Meksika 38, AQSh 30, Peru 28 | So'zsiz format hamma joyda tushunarli. 17:00 Osiyo uchun, 21:00 Yevropa va Amerika uchun mos |
 | 27-dek | 13:03: Focus Test 1286, poyga 1198, 1-qism 1198, 2-qism 6, ajdarcha 6 (23 soat). Jami 3694, 17 layk, 2 obunachi | Yomon ketgan ikkalasi ham rejalashtirilgan holatda Studio'da qo'lda erta ochilgan. Ko'prik to'g'ridan-to'g'ri ochiq yuklandi, natijasi shu taxminni tekshiradi |
 | 28-dek | 27-dek kuni faqat 1 ta video chiqdi: kunlik ish kechikib yetib keldi, Buffer xato berdi | Buffer 28-dek 11:15 da yana ishladi. Har kuni ikkala video tasdiqlanadi |
+| 28-dek | Foydalanuvchi videolar Blender'da qilinishini so'radi (katta video hozir, keyin bitta Short) | Yangi videolar `blender/` orqali chiziladi: `export.js` -> `toon.py` (`run.sh`) -> `compose.py`. 720p, 3 namuna: ~2,8 s/kadr |
