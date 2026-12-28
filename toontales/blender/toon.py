@@ -29,7 +29,7 @@ import addon_utils;addon_utils.enable('cycles')
 sc=bpy.context.scene;sc.render.engine='CYCLES';cy=sc.cycles;cy.device='CPU';cy.samples=SPP;cy.use_adaptive_sampling=SPP>8;cy.adaptive_threshold=.04;cy.adaptive_min_samples=max(4,SPP//3)
 cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.denoising_input_passes='RGB_ALBEDO_NORMAL';cy.denoising_prefilter=os.environ.get('PREF','NONE');cy.denoising_quality=os.environ.get('DQ','FAST');cy.use_light_tree=False
 cy.max_bounces=2;cy.diffuse_bounces=1;cy.glossy_bounces=1;cy.transmission_bounces=1;cy.transparent_max_bounces=6;cy.use_fast_gi=True;cy.fast_gi_method='REPLACE';cy.ao_bounces=1;cy.ao_bounces_render=1;cy.caustics_reflective=cy.caustics_refractive=False;cy.sample_clamp_indirect=4
-r=sc.render;r.use_persistent_data=True;r.resolution_x=RES;r.resolution_y=RES*9//16;r.resolution_percentage=100;r.image_settings.file_format='PNG';r.image_settings.compression=15
+r=sc.render;r.use_persistent_data=True;r.resolution_x=RES;r.resolution_y=RES*16//9 if os.environ.get('TALL') else RES*9//16;r.resolution_percentage=100;r.image_settings.file_format='PNG';r.image_settings.compression=15
 if THR:r.threads_mode='FIXED';r.threads=THR
 sc.view_settings.view_transform='Khronos PBR Neutral' if 'Khronos PBR Neutral' in [e.identifier for e in sc.view_settings.bl_rna.properties['view_transform'].enum_items] else 'Standard'
 cam=bpy.data.objects.new('cam',bpy.data.cameras.new('cam'));sc.collection.objects.link(cam);sc.camera=cam;cam.data.sensor_fit='VERTICAL';cam.data.sensor_height=24;cam.data.clip_end=400
