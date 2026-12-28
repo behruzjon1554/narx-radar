@@ -58,7 +58,7 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 26-dek | 3 Pufak ajdarcha, chiqqan (t906rbvQx1Y; Studio'da 14:02 da qo'lda ochilgan) | Follow the GOLDEN EGG: Buffer kunlik limit xatosi bilan chiqmadi |
 | 27-dek | | Qaysi ko'prik mustahkam?, chiqqan 13:02 (bEoSDFji2pE), Windsor orqali darhol ochiq. Buffer 2 marta "unknown error" berdi |
 | 28-dek | **Uzun multfilm "Who Stole the Golden Eggs?"**, chiqqan 14:36 (IKZnOrPTlbg, 2:18, 16:9, Blender, muqova bilan), Windsor. Bugungi Windsor yuklashi ishlatildi | Follow the GOLDEN EGG, chiqqan 11:15 (nOn4HyOlrro), Buffer |
-| 29-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor (Windsor, 13:00 dan keyin) | **Don't Wake the Giant Rooster!** (Blender, `epshort1.js`), Buffer, 11:30 dan keyin |
+| 29-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor (Windsor, 13:00 dan keyin) | **DON'T WAKE the Giant Rooster!** (Blender, `epshort1.js`, `dont-wake-the-rooster.mp4`), Buffer 11:30 ga navbatda (6b3237e571989f39881226a5) |
 | 30-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi Blender Short: xotira sinovi "nima o'zgardi?" (umumiy auditoriya) |
 | 31-dek | Yangi yil kechasi (Blender) | poyga 2 (Blender) |
 | 1-yan | **Uzun 1**: 1-7-qismlar bitta multikda (16:9) | natijaga qarab |
