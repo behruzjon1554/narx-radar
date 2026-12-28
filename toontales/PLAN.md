@@ -38,6 +38,9 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 - **B o'rin, 17:00:** boshqa mavzu (o'yin, poyga, diqqat sinovi). Buffer ulagichi orqali (25-dek ulandi, bepul tarif: navbatda 10 tagacha).
   Kanal `6b2e425b01be4a856cf0f954`, tashkilot `6b2e41a21fe0fd79cf7c97a0`. `upload_asset` (url) -> `create_post`
   (`customScheduled`, youtube: type short, title, categoryId, madeForKids). Pullik kredit olinmaydi.
+  **Oxirgi Buffer postidan kamida 24 soat 10 daqiqa o'tgan bo'lsin** (oldinroq rad etiladi). Rejalashtirilgan postga ishonib qolinmaydi:
+  vaqti o'tgach `get_post` bilan `sent` va `externalLink` tekshiriladi, xato bo'lsa `shareNow` bilan qayta uriniladi.
+- **Tekshiruv:** kunning ikkala videosi ham chiqqani o'sha kuni tasdiqlanadi, tasdiqlanmaguncha "chiqdi" deyilmaydi.
 - Buffer uzilib qolsa kuniga 1 ta chiqadi: statistikada yaxshiroq ketayotgan tur birinchi bo'ladi, qolgani navbatda kutadi.
   Windsor limitini boshqa yo'l bilan aylanib o'tish yo'q, pullik tarif olinmaydi.
 
@@ -46,12 +49,12 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 23-dek | 1 Oltin tuxum, chiqqan | |
 | 24-dek | 2 Ulkan xo'roz, chiqqan | |
 | 25-dek | | Focus Test, chiqqan (JSgoMLs-v7s, 15:02, umumiy auditoriya); Kim yutadi? poyga, Buffer 20:00 (6b2e42872b0a871074c3d546) |
-| 26-dek | 3 Pufak ajdarcha, yuklandi (t906rbvQx1Y), 21:00 | Follow the GOLDEN EGG, Buffer 17:00 |
-| 27-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | Qaysi ko'prik mustahkam? `which-bridge.mp4`, Buffer 17:00 |
-| 28-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi: Focus Test 2 (umumiy auditoriya), oxirida 4-daraja va'da qilinadi |
-| 29-dek | 6 Yangi o'g'ri: yenot, mushuk detektiv (`Raccoon()` ep5.js da) | yangi: poyga 2, boshqa trassa va boshqa g'olib |
-| 30-dek | 7 Suv osti sarguzashti | yangi: kim kuchli? yoki yashirin narsani top |
-| 31-dek | 8 Yangi yil kechasi | yangi: mushak va hayvonlar, yil yakuni |
+| 26-dek | 3 Pufak ajdarcha, chiqqan (t906rbvQx1Y; Studio'da 14:02 da qo'lda ochilgan) | Follow the GOLDEN EGG: Buffer kunlik limit xatosi bilan chiqmadi |
+| 27-dek | | Qaysi ko'prik mustahkam?, chiqqan 13:02 (bEoSDFji2pE), Windsor orqali darhol ochiq. Buffer 2 marta "unknown error" berdi |
+| 28-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | Follow the GOLDEN EGG, chiqqan 11:15 (nOn4HyOlrro), Buffer |
+| 29-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi: xotira sinovi "nima o'zgardi?" (umumiy auditoriya), oxirida davomi va'da qilinadi |
+| 30-dek | 6 Yangi o'g'ri: yenot, mushuk detektiv (`Raccoon()` ep5.js da) | yangi: poyga 2, boshqa trassa va boshqa g'olib |
+| 31-dek | 8 Yangi yil kechasi | 7 Suv osti sarguzashti |
 | 1-yan | **Uzun 1**: 1-7-qismlar bitta multikda (16:9) | natijaga qarab |
 
 "Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
@@ -84,3 +87,5 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 26-dek | 13:25: 1-qism 1197, Focus Test 1083 (22 soat, tunda to'xtagan), poyga 1168 (17 soat), 2-qism 5. Jami 3453, 16 layk, 2 obunachi | Uch xil mavzu ham ~1100-1200 da to'xtayapti: YouTube sinov partiyasidan o'tolmayapmiz |
 | 26-dek | 1-qism (YouTube Analytics): 875 ko'rishdan 303 tasi qiziqib qolgan (35%), qolganlar o'rtacha videoning 84% ini ko'rgan, 25 s | 25-dekdagi xulosa qisman noto'g'ri edi: muammo uzunlikda emas, **birinchi soniyada**. Boshlanish kuchaytiriladi |
 | 26-dek | Davlatlar (1-qism): Germaniya 114, Indoneziya 112, Hindiston 75, Braziliya 48, Filippin 48, Bangladesh 47, Meksika 38, AQSh 30, Peru 28 | So'zsiz format hamma joyda tushunarli. 17:00 Osiyo uchun, 21:00 Yevropa va Amerika uchun mos |
+| 27-dek | 13:03: Focus Test 1286, poyga 1198, 1-qism 1198, 2-qism 6, ajdarcha 6 (23 soat). Jami 3694, 17 layk, 2 obunachi | Yomon ketgan ikkalasi ham rejalashtirilgan holatda Studio'da qo'lda erta ochilgan. Ko'prik to'g'ridan-to'g'ri ochiq yuklandi, natijasi shu taxminni tekshiradi |
+| 28-dek | 27-dek kuni faqat 1 ta video chiqdi: kunlik ish kechikib yetib keldi, Buffer xato berdi | Buffer 28-dek 11:15 da yana ishladi. Har kuni ikkala video tasdiqlanadi |
