@@ -30,3 +30,11 @@ python3 audio2.py                                              # -> a2.wav
 - `cut.py` - tayyor qismni Shorts uchun qisqartirish: `python3 cut.py 4 "0.35-1.95,2.3-3.3" chiqish.mp4`
 - `epgameN.js`, `audiogameN.py` - o'yin videolari (`EP=game2`).
 - `WIDE=1` - 1920x1080, uzun video uchun.
+
+## Uzun multfilm (bitta voqea, 16:9)
+`epmovie1.js` (sahnalar `SC`, vaqtlar `TT`), `sets.js` (poyga va ko'prik sahnalari), `audiomovie1.py` (o'sha `TT` bilan).
+
+    EP=movie1 ./stillsw.sh 0.5 12 40        # sinov kadrlari -> sheet.jpg
+    for k in 0 1 2 3; do WIDE=1 EP=movie1 node render.js full $k & done; wait   # -> widemovie1/
+    WIDE=1 EP=movie1 MINF=152 MAXF=648 node render.js full 0                    # faqat bir bo'lagi
+    CHECK=1 python3 audiomovie1.py          # hayvon ovozi fondan past joylarni ko'rsatadi
