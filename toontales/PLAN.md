@@ -58,7 +58,7 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 26-dek | 3 Pufak ajdarcha, chiqqan (t906rbvQx1Y; Studio'da 14:02 da qo'lda ochilgan) | Follow the GOLDEN EGG: Buffer kunlik limit xatosi bilan chiqmadi |
 | 27-dek | | Qaysi ko'prik mustahkam?, chiqqan 13:02 (bEoSDFji2pE), Windsor orqali darhol ochiq. Buffer 2 marta "unknown error" berdi |
 | 28-dek | **Uzun multfilm "Who Stole the Golden Eggs?"**, chiqqan 14:36 (IKZnOrPTlbg, 2:18, 16:9, Blender, muqova bilan), Windsor. Bugungi Windsor yuklashi ishlatildi | Follow the GOLDEN EGG, chiqqan 11:15 (nOn4HyOlrro), Buffer |
-| 29-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor (Windsor, 13:00 dan keyin) | **DON'T WAKE the Giant Rooster!** (Blender, `epshort1.js`, `dont-wake-the-rooster.mp4`), Buffer 11:30 ga navbatda (6b3237e571989f39881226a5) |
+| 29-dek | 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor: 14:40 dan keyin Buffer orqali urinib ko'riladi, bo'lmasa 30-dek Windsor | **DON'T WAKE the Giant Rooster!** `dont-wake-the-rooster.mp4`: Buffer 11:30 va 11:37 da limit xatosi berdi, 13:00 dan keyin Windsor orqali |
 | 30-dek | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor | yangi Blender Short: xotira sinovi "nima o'zgardi?" (umumiy auditoriya) |
 | 31-dek | Yangi yil kechasi (Blender) | poyga 2 (Blender) |
 | 1-yan | **Uzun 1**: 1-7-qismlar bitta multikda (16:9) | natijaga qarab |
@@ -97,3 +97,5 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 28-dek | 27-dek kuni faqat 1 ta video chiqdi: kunlik ish kechikib yetib keldi, Buffer xato berdi | Buffer 28-dek 11:15 da yana ishladi. Har kuni ikkala video tasdiqlanadi |
 | 28-dek | Foydalanuvchi videolar Blender'da qilinishini so'radi (katta video hozir, keyin bitta Short) | Yangi videolar `blender/` orqali chiziladi: `export.js` -> `toon.py` (`run.sh`) -> `compose.py`. 720p, 3 namuna: ~2,8 s/kadr |
 | 28-dek 13:25 | Jami 6438 (+2744), 28 layk, 2 obunachi. Tuxumni kuzat 1027 (2 soatda), ko'prik 1346 (1 kunda), poyga 1539, Focus 1316, 1-qism 1198, 2-qism 6, ajdarcha 6 | To'g'ridan-to'g'ri ochiq qo'yilgan 4 ta o'yin ham tarqaldi. Studio'da rejalashtirilgan holatda qo'lda ochilgan 2 tasi yo'q. **Qoida: private + publish_at ishlatilmaydi, video to'g'ridan-to'g'ri public yuklanadi.** O'yin va "tanla" formatlari hikoyadan kuchli |
+| 29-dek | Buffer oldingi postidan 24 soat 14 daqiqa keyin ham rad etdi. Hozircha faqat 25-dek 20:01 va 28-dek 11:15 da qabul qilgan | Buffer'ga ishonib bo'lmaydi: eng muhim video har doim Windsor (13:00 dan keyin), Buffer faqat qo'shimcha urinish |
+| 29-dek | Foydalanuvchi yuborgan reels tahlili (bolalar kanali: Lalafun, 15,7 mln obunachi, oxirgi 10 video o'rtacha 24,9 daqiqa) | Olinadigan g'oya: sanash/rang/qo'shiq mavzusi o'z personajlarimiz bilan, uzun to'plamlar. Olinmaydi: kanal mamlakatini soxta qo'yish |
