@@ -116,7 +116,22 @@ def rbox(w,h,d,r_,seg=3):
 MS={}
 SM={}
 def softmesh(n):
-    if not SOFT or 'box' not in n:return None
+    if not SOFT:return None
+    if 'box' not in n:
+        g=I['geos'].get(n.get('geo'),{});c=n['mat'].get('c') or [0,0,0]
+        if g.get('t')=='ConeGeometry' and 'own' not in n:
+            v=np.array(g['p']).reshape(-1,3);q,h=float(np.abs(v[:,0]).max()),float(np.ptp(v[:,1]))
+            if c[1]>c[0]*2 and q>.5:
+                k=f'fir{q:.2f}'
+                if k not in SM:
+                    a=np.linspace(0,6.283,11)[:-1];parts=[(0,-h/2+h*(j+.5)/6,0,max(.12,(q*.86)*(1-(j+.35)/6))) for j in range(6)]+[(q*.70*math.cos(x),-h/2+.10*h,q*.70*math.sin(x),q*.24) for x in a]+[(q*.46*math.cos(x+.3),-h/2+.33*h,q*.46*math.sin(x+.3),q*.2) for x in a[::2]];parts=[(x,max(y,-h/2+min(R,.25*h)),z,min(R,h*.3+.05)) for x,y,z,R in parts]
+                    m=leafy(blob(7,parts,q*.055,.02),int(9000*min(1.6,q/1.6)),.20*min(1.4,q/1.3),.022,5,(.012,.10,.05),(.07,.34,.13));m.materials.append(SM.setdefault('leafm',pbr('nina',(1,1,1),.6,vcol=True)));SM[k]=m
+                return SM[k]
+            if min(c)>.75 and q>.3:
+                k=f'qk{q:.2f}'
+                if k not in SM:SM[k]=blob(9,[(0,-h/2+h*(j+.5)/5,0,max(.08,q*.9*(1-(j+.4)/5))) for j in range(5)]+[(q*.62*math.cos(x),-h/2+.12*h,q*.62*math.sin(x),q*.27) for x in np.linspace(0,6.283,10)[:-1]],q*.07,.02);SM[k].materials.append(SM.setdefault('qorm',pbr('qorm',(.90,.95,1),.7,bp=dict(scale=9,st=.3,detail=3,dist=.03))))
+                return SM[k]
+        return None
     b=[round(x,2) for x in n['box'][:3]];c=n['mat'].get('c') or [0,0,0];cl=(n['mat'].get('e') or [0])[0]>.05 and b[2]==2 and b[0]>=3
     if b in([2,1.5,2],[1.3,1.1,1.3]):
         k='t'+str(b[0])+str(n['id']%3)
@@ -351,6 +366,9 @@ for n in ND:
             m2=mesh('yer',[[x0,0,z0],[x0,0,z1],[x1,0,z1],[x1,0,z0]],[[0,1,2,3]]);m2.materials.append(pbr('yer',(.075,.24,.03),.9,bp=dict(scale=2.2,st=.5,detail=3,dist=.1)));link('yer',m2,i)
             g=np.random.default_rng(4);k=95000;zz=z1-(z1-z0)*g.random(k)**.75;xx=tx+(g.random(k)-.5)*(9+ (z1-zz)*1.05);ok=(xx>x0)&(xx<x1);xx,zz=xx[ok],zz[ok];k=len(xx);far=(z1-zz)/(z1-z0);h=g.uniform(.10,.21,k)*(1+.5*far);w=.017*(1+1.6*far);an=g.uniform(-1,1,k);d=np.c_[np.cos(an),np.sin(an)];ln=g.normal(size=(k,2))*.06
             V=np.stack([np.c_[xx-d[:,0]*w,np.zeros(k)-.01,zz-d[:,1]*w],np.c_[xx+d[:,0]*w,np.zeros(k)-.01,zz+d[:,1]*w],np.c_[xx+ln[:,0],h,zz+ln[:,1]]],1).reshape(-1,3);F=np.arange(3*k).reshape(-1,3);pt=.5+.5*np.sin(xx*1.1+2*np.sin(zz*.7))*np.sin(zz*.9);t=(g.random(k)*.6+.4*pt)[:,None];cc=np.array([.06,.27,.03])*(1-t)+np.array([.26,.58,.07])*t;CC=np.stack([cc*.55,cc*.55,cc*1.25],1).reshape(-1,3);NN=np.tile([0,1,0],(3*k,1))+np.repeat(g.normal(size=(k,3))*.18,3,0);NN/=np.linalg.norm(NN,axis=1,keepdims=True);m3=mesh('maysa',V,F,NN,CC);m3.materials.append(pbr('maysa',(1,1,1),.55,vcol=True));link('maysa',m3,i)
+        elif GRASS is None and min(n['mat']['c'])>.7 and M[:,0].min()+wx<cx_<M[:,0].max()+wx and M[:,2].min()+wz-14<cz_<M[:,2].max()+wz+14:
+            GRASS=2;x0,x1,z0,z1=M[:,0].min(),M[:,0].max(),M[:,2].min(),M[:,2].max();gx,gz=np.meshgrid(np.linspace(x0,x1,150),np.linspace(z0,z1,130),indexing='ij');gy=.05*np.sin(gx*.9+1.3*np.sin(gz*.6))*np.sin(gz*.8)+.03*np.sin(gx*2.3+gz*1.7)+.55*np.clip((np.abs(gx-(cx_-wx))-4.5)/6,0,1)**2*(.6+.4*np.sin(gz*.9+gx*.4))
+            j=np.arange(gx.size).reshape(gx.shape);F=np.stack([j[:-1,:-1],j[:-1,1:],j[1:,1:],j[1:,:-1]],-1).reshape(-1,4);m2=mesh('qor',np.c_[gx.ravel(),gy.ravel()-.04,gz.ravel()],F);m2.materials.append(pbr('qor',(.80,.88,.98),.75,bp=dict(scale=6,st=.35,detail=4,dist=.05)));link('qor',m2,i)
         continue
     me=nodemesh(n)
     if 'inst' in n:
