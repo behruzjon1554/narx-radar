@@ -5,7 +5,7 @@ Muhit: RES=1280 (eni), SPP=16, THREADS=0"""
 import bpy,sys,os,json,math,time,numpy as np
 from mathutils import Matrix,Vector
 SRC,OUT=sys.argv[1:3];RES=int(os.environ.get('RES',1280));SPP=int(os.environ.get('SPP',16));THR=int(os.environ.get('THREADS',0));os.makedirs(OUT,exist_ok=True)
-FPS=24;C4=Matrix(((1,0,0,0),(0,0,-1,0),(0,1,0,0),(0,0,0,1)));lin=lambda c:[(x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4) for x in c]
+SOFT=bool(os.environ.get('SOFT'));FPS=24;C4=Matrix(((1,0,0,0),(0,0,-1,0),(0,1,0,0),(0,0,0,1)));lin=lambda c:[(x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4) for x in c]
 I=json.load(open(SRC+'/scene.json'));ND=I['nodes'];TT=I['TT']
 if sys.argv[3]=='still':FR=sorted(int(float(x)*FPS) if '.' in x else int(x) for x in sys.argv[4].split(','))
 else:FR=list(range(int(sys.argv[3])+int((sys.argv[6:] or [0])[0]),int(sys.argv[4]),int((sys.argv[5:] or [1])[0])))
@@ -68,6 +68,8 @@ def pbr(name,c,rough=.6,metal=0,emi=None,alpha=1,coat=0,sheen=0,sss=0,bp=None,vc
     if vcol:
         a=t.nodes.new('ShaderNodeVertexColor');a.layer_name='Col';t.links.new(a.outputs[0],p.inputs['Base Color']);
         if sheen:t.links.new(a.outputs[0],p.inputs['Sheen Tint'])
+        if SOFT and not bp:  # yupqa tola va barglarning orqa tomoni ham yuzadek yoritiladi
+            ge=t.nodes.new('ShaderNodeNewGeometry');mu=t.nodes.new('ShaderNodeMath');mu.operation='MULTIPLY_ADD';mu.inputs[1].default_value=-2;mu.inputs[2].default_value=1;t.links.new(ge.outputs['Backfacing'],mu.inputs[0]);vm=t.nodes.new('ShaderNodeVectorMath');vm.operation='SCALE';t.links.new(ge.outputs['Normal'],vm.inputs[0]);t.links.new(mu.outputs[0],vm.inputs['Scale']);t.links.new(vm.outputs[0],p.inputs['Normal'])
     if bp and not os.environ.get('NOBUMP'):bump(t,p,**bp)
     return m
 def emis(name,c,s=1,fog=False):
@@ -112,7 +114,31 @@ def rbox(w,h,d,r_,seg=3):
             q=np.clip(P,-(b-r_),b-r_);n=P-q;n/=np.linalg.norm(n,axis=-1,keepdims=True)+1e-12;V.append((q+n*r_).reshape(-1,3));Nn.append(n.reshape(-1,3));m=len(gu);i=np.arange(m*m).reshape(m,m);g=np.stack([i[:-1,:-1],i[1:,:-1],i[1:,1:],i[:-1,1:]],-1).reshape(-1,4)+o;F.append(g if s>0 else g[:,::-1]);o+=m*m
     RB[key]=(np.concatenate(V),np.concatenate(F),np.concatenate(Nn));return RB[key]
 MS={}
+SM={}
+def softmesh(n):
+    if not SOFT or 'box' not in n:return None
+    b=[round(x,2) for x in n['box'][:3]];c=n['mat'].get('c') or [0,0,0];cl=(n['mat'].get('e') or [0])[0]>.05 and b[2]==2 and b[0]>=3
+    if b in([2,1.5,2],[1.3,1.1,1.3]):
+        k='t'+str(b[0])+str(n['id']%3)
+        if k not in SM:
+            g=np.random.default_rng(n['id']%3+int(b[0]*7));R=b[0]*.5;parts=[(0,0,0,R*.92)]+[(R*.72*math.cos(a+.3),R*g.uniform(-.35,.42),R*.72*math.sin(a+.3),R*g.uniform(.5,.62)) for a in np.linspace(0,6.283,7)[:-1]]+[(0,R*.62,0,R*.62)];m=leafy(blob(n['id'],parts,R*.055,.03),5200 if b[0]>1.5 else 3000,.17,.05,3,(.04,.20,.03),(.22,.55,.07));m.materials.append(pbr('leaf',(1,1,1),.6,vcol=True) if 'leaf' not in SM else SM['leaf']);SM['leaf']=m.materials[0];SM[k]=m
+        return SM[k]
+    if b==[.5,1.6,.5]:
+        if 'trunk' not in SM:
+            q=[(0,y,0,.34-.10*min(1,(y+.8)/1.1)+(.10 if y<-.7 else 0)) for y in np.linspace(-.85,.9,9)];SM['trunk']=blob(5,q,.045,.018);SM['trunk'].materials.append(pbr('bark',(.20,.085,.035),.85,bp=dict(scale=7,st=.6,detail=3,stretch=(1,.25,1),dist=.05)))
+        return SM['trunk']
+    if b==[.24,.24,.24]:
+        if 'apple' not in SM:SM['apple']=ell('apple',(.17,.155,.17),(0,0,0),pbr('apple',(.72,.02,.02),.25,coat=.8),18)
+        return SM['apple']
+    if cl:
+        k='cl'+str(n['id'])
+        if k not in SM:
+            g=np.random.default_rng(n['id']);w,h=b[0]/2,b[1]/2;SM[k]=blob(n['id'],[(x*w*.8,g.uniform(-.1,.25)*h,g.uniform(-.3,.3),h*g.uniform(.75,1.15)*(1-.35*abs(x))) for x in(-1,-.5,0,.5,1)],.16,.05);SM[k].materials.append(MATS.setdefault('cloud',pbr('cloud',(.95,.97,1),.9,emi=(.30,.34,.40),fog=False)))
+        return SM[k]
+    return None
 def nodemesh(n):
+    q=softmesh(n)
+    if q:return q
     if 'box' in n:
         w,h,d,q=n['box'];k=('b',*[round(x,3) for x in n['box']],n['mat']['id'])
         if k not in MS:MS[k]=mesh('b',*rbox(w,h,d,q,4 if max(w,h,d)>1 else 2));MS[k].materials.append(nodemat(n))
@@ -145,14 +171,45 @@ def build(prims,vox,k=.05,name='j'):
         if D is None:D=d
         else:h=np.clip(.5+.5*(D-d)/k,0,1);D=D*(1-h)+d*h-k*h*(1-h)
     v,f,nn,_=marching_cubes(D,0,spacing=(vox,)*3);v=v+lo
-    ds=np.stack([ev(v,pm)-pm[4] for pm in prims],-1);w=np.exp(-(ds-ds.min(-1,keepdims=True))/.006);w/=w.sum(-1,keepdims=True);co=w@np.array([pm[3] for pm in prims]);return mesh(name,v,f[:,::-1],None,co)
+    ds=np.stack([ev(v,pm)-pm[4] for pm in prims],-1);w=np.exp(-(ds-ds.min(-1,keepdims=True))/.006);w/=w.sum(-1,keepdims=True);co=w@np.array([pm[3] for pm in prims]);return mesh(name,v,f,None,co)
+FUR={'chick':(.095,.021,5600,.45),'hen':(.13,.042,5200,.75),'dad':(.13,.042,5200,.75),'bab':(.06,.018,5200,.5),'pen':(.06,.018,5200,.5),'cat':(.085,.018,8000,.6),'rac':(.10,.020,8000,.6)}
+EYP={'chick':(.12,.22,.22,.105),'hen':(.27,.55,.4,.2),'dad':(.27,.55,.4,.2),'pen':(.21,.42,.44,.18),'bab':(.21,.42,.44,.18),'cat':(.31,.56,.5,.22),'rac':(.3,.55,.48,.2)}
+def furry(me,base,part,seed=1):
+    q=FUR.get(base)
+    if not q:return None
+    L,w,n,down=q;g=np.random.default_rng(seed);v=np.zeros(len(me.vertices)*3,np.float32);me.vertices.foreach_get('co',v);v=v.reshape(-1,3);nn=np.zeros(len(v)*3,np.float32);me.vertices.foreach_get('normal',nn);nn=nn.reshape(-1,3);c=np.zeros(len(v)*4,np.float32);me.color_attributes['Col'].data.foreach_get('color',c);c=c.reshape(-1,4)[:,:3];f=np.zeros(len(me.polygons)*3,np.int32);me.loops.foreach_get('vertex_index',f);f=f.reshape(-1,3)
+    a=np.linalg.norm(np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]),axis=1);A=a.sum()/2;n=int(min(n*2,n*max(.12,A/2.2)));t=g.choice(len(f),n,p=a/a.sum());u=g.random((n,2));u=np.where(u.sum(1,keepdims=True)>1,1-u,u);W_=np.c_[1-u.sum(1),u][:,:,None];P=(v[f[t]]*W_).sum(1);N_=(nn[f[t]]*W_).sum(1);N_/=np.linalg.norm(N_,axis=1,keepdims=True)+1e-9;C=(c[f[t]]*W_).sum(1)
+    ok=~((C[:,0]>.55)&(C[:,1]<.42)&(C[:,1]>.08)&(C[:,2]<.06)) if base in('chick','hen','dad','bab','pen') else np.ones(n,bool)   # tumshuq va oyoqda pat yo'q
+    if base in('hen',):ok&=~((C[:,0]>.5)&(C[:,1]<.1))
+    if part=='head' and base in EYP:
+        x,y,z,R=EYP[base];
+        for sgn in(-1,1):ok&=np.linalg.norm((P-[sgn*x,y,z+.03])*[1,.85,.8],axis=1)>R
+    if base=='dad':ok&=~((C[:,0]>.6)&(C[:,1]<.1))
+    if part=='head' and base in('cat','rac'):ok&=np.linalg.norm(P-{'cat':[0,.375,.64],'rac':[0,.37,.73]}[base],axis=1)>{'cat':.10,'rac':.15}[base]
+    P,N_,C=P[ok],N_[ok],C[ok];n=len(P);dn=np.array([0,-1.,0])-N_*(-N_[:,1:2]);dn+=g.normal(size=(n,3))*.42;D=N_*.42+dn*down*1.1+g.normal(size=(n,3))*.10;D/=np.linalg.norm(D,axis=1,keepdims=True);face=(N_[:,2]>.6)&(part=='head');ln=L*g.uniform(.65,1.25,n)*np.where(face,.55,1);S_=np.cross(D,N_);S_/=np.linalg.norm(S_,axis=1,keepdims=True)+1e-9;S_*=np.sign((np.cross(S_,D)*N_).sum(1))[:,None]
+    b=P-N_*.012;V=np.stack([b-S_*w/2,b+S_*w/2,b+D*ln[:,None]*.55+S_*w*.36,b+D*ln[:,None]*.55-S_*w*.36,b+D*ln[:,None]+np.array([0,-.12,0])*ln[:,None]],1).reshape(-1,3);i=np.arange(n)[:,None]*5;F=np.concatenate([i+[0,1,2],i+[0,2,3],i+[3,2,4]]);sh=g.uniform(.90,1.08,n)[:,None];CC=np.repeat((C*sh)[:,None],5,1);CC[:,4]*=1.10;CC[:,:2]*=.93;NN=np.repeat((N_*.9+D*.25)[:,None],5,1).reshape(-1,3);NN/=np.linalg.norm(NN,axis=1,keepdims=True)
+    return mesh('FUR',V,F,NN,CC.reshape(-1,3).clip(0,1))
+def blob(seed,parts,vox,amp=.07,name='blob'):
+    """yumaloq shox-shabba yoki bulut: sharlar birlashmasi + mayda g'adir"""
+    g=np.random.default_rng(seed);parts=np.array(parts,float);lo=(parts[:,:3]-parts[:,3:]).min(0)-.2;hi=(parts[:,:3]+parts[:,3:]).max(0)+.2;ax=[np.arange(a,b+vox,vox) for a,b in zip(lo,hi)];P=np.stack(np.meshgrid(*ax,indexing='ij'),-1);D=None
+    for x,y,z,R in parts:
+        d=np.linalg.norm(P-[x,y,z],axis=-1)-R
+        if D is None:D=d
+        else:h=np.clip(.5+.5*(D-d)/.12,0,1);D=D*(1-h)+d*h-.12*h*(1-h)
+    for k in(5,11):
+        a=g.uniform(0,6,3);D=D+amp*(5/k)*np.sin(P[...,0]*k+a[0])*np.sin(P[...,1]*k+a[1])*np.sin(P[...,2]*k+a[2])
+    v,f,_,_=marching_cubes(D,0,spacing=(vox,)*3);return mesh(name,v+lo,f)
+def leafy(me,n,L,w,seed,cA,cB):
+    """barglar yoki maysa: yuzaga sochilgan yaproqchalar"""
+    g=np.random.default_rng(seed);v=np.zeros(len(me.vertices)*3,np.float32);me.vertices.foreach_get('co',v);v=v.reshape(-1,3);nn=np.zeros_like(v).ravel();me.vertices.foreach_get('normal',nn);nn=nn.reshape(-1,3);i=g.integers(0,len(v),n);P=v[i]+g.normal(size=(n,3))*.02;N_=nn[i];D=N_*.5+g.normal(size=(n,3))*.55;D/=np.linalg.norm(D,axis=1,keepdims=True);S_=np.cross(D,N_+g.normal(size=(n,3))*.3);S_/=np.linalg.norm(S_,axis=1,keepdims=True)+1e-9;ln=L*g.uniform(.6,1.3,n)[:,None];V=np.stack([P,P+D*ln*.5+S_*w,P+D*ln,P+D*ln*.5-S_*w],1).reshape(-1,3);j=np.arange(n)[:,None]*4;F=np.concatenate([j+[0,1,2],j+[0,2,3]]);t=g.random(n)[:,None]*.75+.25*np.clip(N_[:,1:2]*.5+.5,0,1);CC=np.repeat((np.array(cA)*(1-t)+np.array(cB)*t)[:,None],4,1).reshape(-1,3);NN=np.repeat((N_*.85+D*.3)[:,None],4,1).reshape(-1,3);NN/=np.linalg.norm(NN,axis=1,keepdims=True)
+    f=np.zeros(len(me.polygons)*3,np.int32);me.loops.foreach_get('vertex_index',f);f=f.reshape(-1,3);k=len(v);return mesh(me.name+'l',np.concatenate([v,V]),np.concatenate([f,F+k]),np.concatenate([nn,NN]),np.concatenate([np.tile(np.array(cA)*.8,(k,1)),CC]))
 KIND={'cat':'fur','rac':'fur','hen':'feather','dad':'feather','chick':'feather','drg':'scale','pen':'feather'}
 kind=lambda c:'chick_'+c[4:] if c.startswith('kidc') else 'bab' if c.startswith('bab') else 'chick' if c.startswith('kid') else c
 BP={'fur':dict(scale=26,st=.55,detail=3,stretch=(1,.22,1),dist=.03),'feather':dict(scale=9,st=.35,stretch=(1,.6,1),dist=.03),'scale':dict(scale=11,st=.3,dist=.025)}
 IRIS={'cat':(.10,.55,.16),'rac':(.55,.25,.06),'hen':(.35,.13,.04),'dad':(.9,.35,.02),'chick':(.10,.04,.02),'drg':(.02,.5,.75),'pen':(.08,.3,.8),'bab':(.08,.3,.8)}
 CM={}
 def charmat(kd):
-    if kd not in CM:s=KIND.get(kd.split('_')[0],'feather');CM[kd]=pbr('ch_'+kd,(1,1,1),rough={'fur':.75,'feather':.65,'scale':.38}[s],sheen={'fur':.6,'feather':.35,'scale':.0}[s],coat=.25 if s=='scale' else 0,bp=BP[s],vcol=True)
+    if kd not in CM:s=KIND.get(kd.split('_')[0],'feather');CM[kd]=pbr('ch_'+kd,(1,1,1),rough={'fur':.75,'feather':.65,'scale':.38}[s],sheen={'fur':.6,'feather':.35,'scale':.0}[s],coat=.25 if s=='scale' else 0,bp=None if SOFT and s!='scale' else BP[s],vcol=True)
     return CM[kd]
 eyeW=pbr('eyeW',(.93,.94,.96),.12,coat=1,emi=(.05,.05,.05));eyeB=pbr('eyeB',(.006,.005,.008),.08,coat=1);eyeH=emis('eyeH',(1,1,1),2.2);lidM=pbr('lid',(.02,.012,.02),.5)
 def ell(name,q,off,m,seg=24):
@@ -214,7 +271,9 @@ def charparts():
     return by
 OWN=charparts();OBJ=[]  # (object, node id, maxsus)
 def link(name,me,nid,sp=None):
-    o=bpy.data.objects.new(name,me);sc.collection.objects.link(o);OBJ.append([o,nid,sp]);return o
+    o=bpy.data.objects.new(name,me);sc.collection.objects.link(o);OBJ.append([o,nid,sp])
+    if me.name.startswith(('FUR','maysa')):o.visible_shadow=o.visible_diffuse=o.visible_glossy=False
+    return o
 def addchar(j):
     ow=j['joint'];ch,part=ow.split('/');kd=kind(ch);ns=OWN.get(ow,[]);key=(kd,part)
     if part.startswith('eyes'):
@@ -244,14 +303,16 @@ def addchar(j):
                 g=np.array(I['geos'][n['geo']]['p']).reshape(-1,3);pr.append(('cone',(float(np.abs(g[:,0]).max()),float(np.ptp(g[:,1]))),iM,c,.01 if len(ns)>1 and np.abs(g[:,0]).max()<.2 and part.startswith('ears') else 0))
         ex=extra(kd,part,pr);pr+=ex
         if pr:
-            big=part in('body','head');m=build(pr,.021 if big else .015 if part!='mouth' else .012,k=.055 if big else .03,name=ow);m.materials.append(charmat(kd) if part!='mouth' else pbr('mouth',(.12,.008,.02),.35,coat=.5));ms.append(m)
+            big=part in('body','head');m=build(pr,.021 if big else .015 if part!='mouth' else .012,k=.055 if big else .03,name=ow);fu=furry(m,kd.split('_')[0],part,len(JM)) if SOFT and part!='mouth' and part!='jaw' and not part.startswith(('legs','brows')) else None
+            if fu:fu.materials.append(charmat(kd));ms.append(fu)
+            m.materials.append(charmat(kd) if part!='mouth' else pbr('mouth',(.12,.008,.02),.35,coat=.5));ms.append(m)
         JM[key]=ms
     for m in JM[key]:link(ow,m,j['id'])
 # ---- qaysi narsalar kerak
 seen=np.zeros(len(ND),bool)
 for f in ST.values():
     cp=np.array(f['cam'])[12:15];p=f['mat'][:,[3,7,11]];seen|=f['vis']&((np.linalg.norm(p-cp,axis=1)<130)|np.array(['inst' in n for n in ND]))
-t0=time.time();SEA=None
+t0=time.time();SEA=None;GRASS=None;st0=next(iter(ST.values()))
 def simple(name,make,nid):
     m=make();link(name,m,nid)
 for n in ND:
@@ -282,6 +343,15 @@ for n in ND:
             for q,cc in((.45,(.10,.22,.30,1)),(.65,(.25,.65,.75,1)),(.82,(.75,.8,.4,1))):e.new(q).color=cc
             t.links.new(lw.outputs['Facing'],cr.inputs[0]);see(t,cr.outputs[0],o,.85);MATS['bub']=m
         me=nodemesh(n).copy();me.materials.clear();me.materials.append(MATS['bub']);link('bub',me,i);continue
+    if SOFT and 'inst' in n:
+        M=np.array(n['inst']).reshape(-1,4,4)[:,3,:3]
+        cx_=np.mean([f['cam'][12] for f in ST.values()]);cz_=np.mean([f['cam'][14] for f in ST.values()]);wx=st0['mat'][i][3];wz=st0['mat'][i][11]
+        if GRASS is None and n['mat']['c'][1]>n['mat']['c'][0]*1.3 and M[:,0].min()+wx<cx_<M[:,0].max()+wx and M[:,2].min()+wz-14<cz_<M[:,2].max()+wz+14:
+            GRASS=1;w0=st0['mat'][i][[3,7,11]];x0,z0=M[:,0].min()-.75,M[:,2].min()-.75;x1,z1=M[:,0].max()+.75,M[:,2].max()+.75;tx=np.array([f['cam'][12] for f in ST.values()]).mean()-w0[0]
+            m2=mesh('yer',[[x0,0,z0],[x0,0,z1],[x1,0,z1],[x1,0,z0]],[[0,1,2,3]]);m2.materials.append(pbr('yer',(.075,.24,.03),.9,bp=dict(scale=2.2,st=.5,detail=3,dist=.1)));link('yer',m2,i)
+            g=np.random.default_rng(4);k=95000;zz=z1-(z1-z0)*g.random(k)**.75;xx=tx+(g.random(k)-.5)*(9+ (z1-zz)*1.05);ok=(xx>x0)&(xx<x1);xx,zz=xx[ok],zz[ok];k=len(xx);far=(z1-zz)/(z1-z0);h=g.uniform(.10,.21,k)*(1+.5*far);w=.017*(1+1.6*far);an=g.uniform(-1,1,k);d=np.c_[np.cos(an),np.sin(an)];ln=g.normal(size=(k,2))*.06
+            V=np.stack([np.c_[xx-d[:,0]*w,np.zeros(k)-.01,zz-d[:,1]*w],np.c_[xx+d[:,0]*w,np.zeros(k)-.01,zz+d[:,1]*w],np.c_[xx+ln[:,0],h,zz+ln[:,1]]],1).reshape(-1,3);F=np.arange(3*k).reshape(-1,3);pt=.5+.5*np.sin(xx*1.1+2*np.sin(zz*.7))*np.sin(zz*.9);t=(g.random(k)*.6+.4*pt)[:,None];cc=np.array([.06,.27,.03])*(1-t)+np.array([.26,.58,.07])*t;CC=np.stack([cc*.55,cc*.55,cc*1.25],1).reshape(-1,3);NN=np.tile([0,1,0],(3*k,1))+np.repeat(g.normal(size=(k,3))*.18,3,0);NN/=np.linalg.norm(NN,axis=1,keepdims=True);m3=mesh('maysa',V,F,NN,CC);m3.materials.append(pbr('maysa',(1,1,1),.55,vcol=True));link('maysa',m3,i)
+        continue
     me=nodemesh(n)
     if 'inst' in n:
         v=np.zeros(len(me.vertices)*3,np.float32);me.vertices.foreach_get('co',v);v=v.reshape(-1,3);f=np.array([p.vertices[:] for p in me.polygons]);M=np.array(n['inst']).reshape(-1,4,4)[:,3,:3];V=(v[None]+M[:,None]).reshape(-1,3);F=(f[None]+(np.arange(len(M))*len(v))[:,None,None]).reshape(-1,f.shape[1]);m2=mesh('gr',V,F);m2.materials.append(nodemat(n));link('gr',m2,i);continue
