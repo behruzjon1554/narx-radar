@@ -58,9 +58,9 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 26-dek | 3 Pufak ajdarcha, chiqqan (t906rbvQx1Y; Studio'da 14:02 da qo'lda ochilgan) | Follow the GOLDEN EGG: Buffer kunlik limit xatosi bilan chiqmadi |
 | 27-dek | | Qaysi ko'prik mustahkam?, chiqqan 13:02 (bEoSDFji2pE), Windsor orqali darhol ochiq. Buffer 2 marta "unknown error" berdi |
 | 28-dek | **Uzun multfilm "Who Stole the Golden Eggs?"**, chiqqan 14:36 (IKZnOrPTlbg, 2:18, 16:9, Blender, muqova bilan), Windsor. Bugungi Windsor yuklashi ishlatildi | Follow the GOLDEN EGG, chiqqan 11:15 (nOn4HyOlrro), Buffer |
-| 29-dek | **5 LITTLE CHICKS: Where Is Number 5?** `five-little-chicks.mp4` (Blender, `epcount1.js`) tayyor: 14:42 da Buffer orqali urinib ko'riladi, bo'lmasa 30-dek Windsor | **DON'T WAKE the Giant Rooster!**, chiqqan 13:03 (tG0IgkNiEck, yangi momiq ko'rinish), Windsor |
-| 30-dek | jo'jalar chiqmagan bo'lsa shu, bo'lmasa 4 Ayyor pingvin `egg-thief-ep4-short.mp4` tayyor | 5 Birinchi parvoz `egg-thief-ep5.mp4` tayyor yoki yangi Blender Short: xotira sinovi (umumiy auditoriya) |
-| 31-dek | **GUESS WHO Is in the Gift! (yangi yil)** `guess-the-gift.mp4` (Blender, `epgift1.js`), Windsor 13:00 | poyga 2 (Blender), Buffer qabul qilsa |
+| 29-dek | jo'jalar chiqmadi: Buffer bepul tarifda YouTube'ga avtomatik chiqarishni yopdi | **DON'T WAKE the Giant Rooster!**, chiqqan 13:03 (tG0IgkNiEck), Windsor |
+| 30-dek | **5 LITTLE CHICKS: Where Is Number 5?** `five-little-chicks.mp4`, Windsor 13:00 dan keyin | (ikkinchi yo'l yo'q) |
+| 31-dek | **GUESS WHO Is in the Gift! (yangi yil)** `guess-the-gift.mp4`, Windsor 13:00 dan keyin | (ikkinchi yo'l yo'q) |
 | 1-yan | **Uzun 1**: 1-7-qismlar bitta multikda (16:9) | natijaga qarab |
 
 "Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
@@ -101,3 +101,5 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 29-dek | Foydalanuvchi yuborgan reels tahlili (bolalar kanali: Lalafun, 15,7 mln obunachi, oxirgi 10 video o'rtacha 24,9 daqiqa) | Olinadigan g'oya: sanash/rang/qo'shiq mavzusi o'z personajlarimiz bilan, uzun to'plamlar. Olinmaydi: kanal mamlakatini soxta qo'yish |
 | 29-dek | Foydalanuvchi ko'rinishni ko'proq "Blender'dek" qilishni so'radi | `SOFT=1 blender/run.sh ...`: pat va mo'yna, maysa, bargli daraxt, momiq bulut. Yangi videolar doim shu bilan chiziladi (~2,1 s/kadr) |
 | 29-dek 13:02 | Jami 6841 (+403), 2 obunachi. Ko'prik 1454, poyga 1541, Tuxumni kuzat 1316, uzun multfilm 4 (22 soatda). Yangi izoh yo'q (3 ta, hammasiga javob berilgan) | Shorts ~1200-1500 da to'xtaydi, uzun video deyarli tarqalmadi: unga Shorts'dan yo'naltirish kerak |
+| 29-dek 16:42 | Buffer: "Automatic publishing to YouTube is not available on the Free plan right now". Pullik tarif olinmaydi | Avtomatik yuklash endi faqat Windsor: **kuniga 1 ta**. Buffer'ga urinilmaydi. Ikkinchisini foydalanuvchi xohlasa telefondan qo'yadi (fayl va matn tayyorlab beriladi) |
+| 29-dek 16:42 | Xo'roz 3 soat 40 daqiqada 0 ko'rish, to'g'ridan-to'g'ri ochiq yuklangan bo'lsa ham | "To'g'ridan-to'g'ri ochiq = tarqaladi" taxmini tasdiqlanmadi. 30-dek ertalab qayta qaraladi, Studio'da cheklov bor-yo'qligi so'raldi |
