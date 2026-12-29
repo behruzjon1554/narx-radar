@@ -147,12 +147,12 @@ def build(prims,vox,k=.05,name='j'):
     v,f,nn,_=marching_cubes(D,0,spacing=(vox,)*3);v=v+lo
     ds=np.stack([ev(v,pm)-pm[4] for pm in prims],-1);w=np.exp(-(ds-ds.min(-1,keepdims=True))/.006);w/=w.sum(-1,keepdims=True);co=w@np.array([pm[3] for pm in prims]);return mesh(name,v,f[:,::-1],None,co)
 KIND={'cat':'fur','rac':'fur','hen':'feather','dad':'feather','chick':'feather','drg':'scale','pen':'feather'}
-kind=lambda c:'bab' if c.startswith('bab') else 'chick' if c.startswith('kid') else c
+kind=lambda c:'chick_'+c[4:] if c.startswith('kidc') else 'bab' if c.startswith('bab') else 'chick' if c.startswith('kid') else c
 BP={'fur':dict(scale=26,st=.55,detail=3,stretch=(1,.22,1),dist=.03),'feather':dict(scale=9,st=.35,stretch=(1,.6,1),dist=.03),'scale':dict(scale=11,st=.3,dist=.025)}
 IRIS={'cat':(.10,.55,.16),'rac':(.55,.25,.06),'hen':(.35,.13,.04),'dad':(.9,.35,.02),'chick':(.10,.04,.02),'drg':(.02,.5,.75),'pen':(.08,.3,.8),'bab':(.08,.3,.8)}
 CM={}
 def charmat(kd):
-    if kd not in CM:s=KIND.get(kd,'feather');CM[kd]=pbr('ch_'+kd,(1,1,1),rough={'fur':.75,'feather':.65,'scale':.38}[s],sheen={'fur':.6,'feather':.35,'scale':.0}[s],coat=.25 if s=='scale' else 0,bp=BP[s],vcol=True)
+    if kd not in CM:s=KIND.get(kd.split('_')[0],'feather');CM[kd]=pbr('ch_'+kd,(1,1,1),rough={'fur':.75,'feather':.65,'scale':.38}[s],sheen={'fur':.6,'feather':.35,'scale':.0}[s],coat=.25 if s=='scale' else 0,bp=BP[s],vcol=True)
     return CM[kd]
 eyeW=pbr('eyeW',(.93,.94,.96),.12,coat=1,emi=(.05,.05,.05));eyeB=pbr('eyeB',(.006,.005,.008),.08,coat=1);eyeH=emis('eyeH',(1,1,1),2.2);lidM=pbr('lid',(.02,.012,.02),.5)
 def ell(name,q,off,m,seg=24):
@@ -192,8 +192,8 @@ def extra(kd,part,P):
         w=0xb5321e if kd=='dad' else 0xffffff
         if part=='body':e((.66,.5,.62),0,.42,.05,w);e((.42,.34,.3),0,.4,.42,0xffffff if kd=='hen' else 0xc9452e)
         if part=='head':e((.2,.12,.12),-.26,.3,.34,w);e((.2,.12,.12),.26,.3,.34,w)
-    if kd=='chick':
-        if part=='body':e((.27,.27,.26),0,.27,0,0xffdc2e)
+    if kd.split('_')[0]=='chick':
+        if part=='body':A.append(('ell',(.27,.27,.26),T3(0,.27,0),P[0][3],0))
         if part=='head':e((.07,.04,.03),-.17,.12,.2,0xffa24a,.01);e((.07,.04,.03),.17,.12,.2,0xffa24a,.01)
     if kd=='drg':
         if part=='head':
@@ -220,12 +220,12 @@ def addchar(j):
     if part.startswith('eyes'):
         s=ns[0]['box'][0]/.3
         if key not in JM:
-            ir=IRIS[kd];JM[key]=[(ell('w',(.172*s,.215*s,.085*s),(0,0,0),eyeW),'open'),(tube('lid',[(x*.17*s,-.05*s*(1-(x)**2)+.01*s,.075*s*(1-.5*x*x)) for x in np.linspace(-1,1,9)],.022*s,lidM),'closed')]
+            JM[key]=[(ell('w',(.172*s,.215*s,.085*s),(0,0,0),eyeW),'open'),(tube('lid',[(x*.17*s,-.05*s*(1-(x)**2)+.01*s,.075*s*(1-.5*x*x)) for x in np.linspace(-1,1,9)],.022*s,lidM),'closed')]
         for m,sp_ in JM[key]:link(ow,m,j['id'],sp_)
         return
     if part.startswith('pu'):
         s=ns[0]['box'][0]/.19
-        if key not in JM:JM[key]=[ell('ir',(.128*s,.165*s,.052*s),(0,0,0),pbr('iris_'+kd,IRIS[kd],.2,coat=1,emi=[x*.25 for x in IRIS[kd]])),ell('pp',(.092*s,.125*s,.05*s),(0,0,.0085*s),eyeB),ell('hl',(.034*s,.042*s,.014*s),(.045*s,.07*s,.05*s),eyeH,12),ell('h2',(.016*s,.018*s,.01*s),(-.04*s,-.055*s,.052*s),eyeH,10)]
+        if key not in JM:JM[key]=[ell('ir',(.128*s,.165*s,.052*s),(0,0,0),pbr('iris_'+kd,IRIS[kd.split('_')[0]],.2,coat=1,emi=[x*.25 for x in IRIS[kd.split('_')[0]]])),ell('pp',(.092*s,.125*s,.05*s),(0,0,.0085*s),eyeB),ell('hl',(.034*s,.042*s,.014*s),(.045*s,.07*s,.05*s),eyeH,12),ell('h2',(.016*s,.018*s,.01*s),(-.04*s,-.055*s,.052*s),eyeH,10)]
         for m in JM[key]:link(ow,m,j['id'],'pu')
         return
     if not ns:return

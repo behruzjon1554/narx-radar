@@ -4,7 +4,7 @@ const D=path.join(__dirname,'..'),out=process.argv[2],fps=+(process.argv[3]||24)
 const TALL=!!process.env.TALL;const wide=x=>(TALL?x:x.replace('W=1080,H=1920','W=1920,H=1080').replace(/const txt=/,'const txt=()=>{};const txt_=')).replace('g.castShadow=g.receiveShadow=true;return g}','g.castShadow=g.receiveShadow=true;g.ub=[w,h,d,r];return g}');
 const X=`
 R.render=()=>{};const _di=cx.drawImage.bind(cx);cx.drawImage=()=>{};let _tx=0;const _ft=cx.fillText.bind(cx);cx.fillText=(...a)=>{_tx=1;_ft(...a)};
-const CH={cat,hen,chick,dad,drg,rac,pen,bab0:bab[0],bab1:bab[1],bab2:bab[2],...(typeof kids!='undefined'?Object.fromEntries(kids.map((k,i)=>['kid'+i,k])):{}),...(typeof kid!='undefined'?{kid0:kid}:{})};const XN=[],T_X=T;
+const CH={cat,hen,chick,dad,drg,rac,pen,bab0:bab[0],bab1:bab[1],bab2:bab[2],...(typeof kids!='undefined'?Object.fromEntries(kids.map((k,i)=>['kid'+i,k])):{}),...(typeof kid!='undefined'?{kid0:kid}:{}),...(typeof ckids!='undefined'?Object.fromEntries(ckids.map((k,i)=>['kidc'+i,k])):{})};const XN=[],T_X=T;
 const hx=c=>[c.r,c.g,c.b];
 window.xinit=()=>{const J=new Map();for(const[n,c]of Object.entries(CH)){const add=(o,k)=>{if(o&&!J.has(o))J.set(o,n+'/'+k)};add(c,'root');add(c.body,'body');add(c.head,'head');add(c.jaw,'jaw');add(c.mouth,'mouth');for(const k of['legs','arms','ears','tail','wings','brows','eyes'])(c[k]||[]).forEach((o,i)=>{add(o,k+i);if(k=='eyes')add(o.pu,'pu'+i)})}
  S.updateMatrixWorld(true);const geos={},nodes=[];S.traverse(o=>{const jn=J.get(o);if(!o.isMesh&&!jn)return;const n={id:nodes.length};XN.push(o);if(jn)n.joint=jn;if(o.isMesh){let a=o;while(a&&!J.has(a))a=a.parent;if(a){n.own=J.get(a);n.loc=new T_X.Matrix4().copy(a.matrixWorld).invert().multiply(o.matrixWorld).toArray()}
