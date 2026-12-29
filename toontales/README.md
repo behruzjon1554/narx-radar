@@ -38,3 +38,11 @@ python3 audio2.py                                              # -> a2.wav
     for k in 0 1 2 3; do WIDE=1 EP=movie1 node render.js full $k & done; wait   # -> widemovie1/
     WIDE=1 EP=movie1 MINF=152 MAXF=648 node render.js full 0                    # faqat bir bo'lagi
     CHECK=1 python3 audiomovie1.py          # hayvon ovozi fondan past joylarni ko'rsatadi
+
+## Blender'da chizish (asosiy yo'l, 28-dekabrdan)
+Kerak: `uv venv --python 3.13 /root/blenv && uv pip install --python /root/blenv/bin/python bpy==5.2.6 numpy pillow scikit-image scipy`, `X=<ish papkasi>`.
+
+    TALL=1 EP=count1 node blender/export.js $X/c24 24                         # harakat, kamera, yozuvlar (uzun videoda TALL'siz)
+    TALL=1 SOFT=1 RES=720 SPP=4 SCENES="0 408" blender/run.sh $X/c24 $X/kadr   # to'xtasa, qayta yuritilsa davom etadi (fon chegarasi 2 soat)
+    python3 blender/compose.py $X/c24 $X/kadr ovoz.wav chiqish.mp4             # 1080p, yozuvlar va ovoz bilan
+    TALL=1 SOFT=1 RES=540 SPP=4 /root/blenv/bin/python blender/toon.py $X/c24 $X/sinov still 60,212   # sinov kadrlari
