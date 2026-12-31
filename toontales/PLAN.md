@@ -60,7 +60,7 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 28-dek | **Uzun multfilm "Who Stole the Golden Eggs?"**, chiqqan 14:36 (IKZnOrPTlbg, 2:18, 16:9, Blender, muqova bilan), Windsor. Bugungi Windsor yuklashi ishlatildi | Follow the GOLDEN EGG, chiqqan 11:15 (nOn4HyOlrro), Buffer |
 | 29-dek | jo'jalar chiqmadi: Buffer bepul tarifda YouTube'ga avtomatik chiqarishni yopdi | **DON'T WAKE the Giant Rooster!**, chiqqan 13:03 (tG0IgkNiEck), Windsor |
 | 30-dek | "What If Your Hen Laid a GOLDEN EGG Every Day?" (OE_fW8Ico50, 13:01, umumiy auditoriya): foydalanuvchining boshqa Claude suhbati qo'ygan, bizniki emas | Windsor yuklashi shunga ketgan |
-| 31-dek | **GUESS WHO Is in the Gift! (yangi yil)** `guess-the-gift.mp4`, Windsor 13:00 dan keyin | (ikkinchi yo'l yo'q) |
+| 31-dek | **GUESS WHO Is in the Gift! Happy New Year!**, chiqqan 13:25 (-DynIrp0Htc), Windsor | |
 | 1-yan | **5 LITTLE CHICKS: Where Is Number 5?** `five-little-chicks.mp4`, Windsor 13:00 dan keyin (foydalanuvchi telefondan qo'yib yuborgan bo'lsa, o'rniga pingvin) | |
 
 "Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
@@ -105,3 +105,4 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 29-dek 16:42 | Xo'roz 3 soat 40 daqiqada 0 ko'rish, to'g'ridan-to'g'ri ochiq yuklangan bo'lsa ham | "To'g'ridan-to'g'ri ochiq = tarqaladi" taxmini tasdiqlanmadi. 30-dek ertalab qayta qaraladi, Studio'da cheklov bor-yo'qligi so'raldi |
 | 30-dek 13:30 | Jami 6922 (+81), 28 layk, 3 obunachi. Xo'roz 24 soatda 7, What If 25 daqiqada 68 | Tarqalmaganlarga Shorts lentasidan 0 ko'rish kelgan (faqat qidiruvdan). Oxirigacha ko'rish: ko'prik 115%, poyga 107%, tuxum 106%, Focus 79%, 1-qism 82%. Birinchi soniyada qolganlar: ko'prik 47%, poyga 42%, tuxum 38%, 1-qism 37%, Focus 34% |
 | 30-dek xulosa | "Tanla/top" o'yinlari 4 tadan 4 tasi tarqaldi, hikoyalar 4 tadan 1 tasi (1, 2, ajdarcha, xo'roz) | **Har bir Short savol bilan boshlanadi va tomoshabin tanlaydi yoki topadi.** Sof hikoya Short'lar to'xtatiladi. Yuklashdan oldin action history tekshiriladi: boshqa suhbat ham shu yagona yuklashni ishlatishi mumkin |
+| 31-dek 13:25 | Jami 8057 (+1135), 34 layk, 6 obunachi (+3). What If 24 soatda 1201 va 6 layk (umumiy auditoriya, ingliz ovozi bilan, 33 soniya); xo'roz 48 soatda 10 | Savol bilan boshlangan 5 tadan 5 tasi tarqaldi. 2-yanvar uchun: xotira sinovi "What changed?" (umumiy auditoriya, momiq ko'rinish). 1-yanvardagi uzun to'plam qoldirildi: qismlar 7 taga yetmadi, uzun video 3 kunda 6 ko'rish |
