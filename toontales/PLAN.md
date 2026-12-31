@@ -61,7 +61,8 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 29-dek | jo'jalar chiqmadi: Buffer bepul tarifda YouTube'ga avtomatik chiqarishni yopdi | **DON'T WAKE the Giant Rooster!**, chiqqan 13:03 (tG0IgkNiEck), Windsor |
 | 30-dek | "What If Your Hen Laid a GOLDEN EGG Every Day?" (OE_fW8Ico50, 13:01, umumiy auditoriya): foydalanuvchining boshqa Claude suhbati qo'ygan, bizniki emas | Windsor yuklashi shunga ketgan |
 | 31-dek | **GUESS WHO Is in the Gift! Happy New Year!**, chiqqan 13:25 (-DynIrp0Htc), Windsor | |
-| 1-yan | TASDIQ KUTILYAPTI (31-dek): "What If Your Hen Could TALK?" (boshqa suhbatdan, foydalanuvchining Drive'ida `what_if_hen_could_talk_short.mp4`, yuklab olib tekshirilgan) yoki **5 LITTLE CHICKS** `five-little-chicks.mp4`. Javob bo'lmasa jo'jalar chiqadi | qolgani 2-yanvarga |
+| 1-yan 13:25 | **What If Your Hen Could TALK? 🐔 #shorts** (foydalanuvchi 31-dek tasdiqladi, ochiq). Fayl: foydalanuvchining Drive'ida `what_if_hen_could_talk_short.mp4`, sha256 edc622708dce46147aea3c01975efce0ad6e501ced82609e0c357a9b98098d6d; yuklash paytida `episodes/what-if-hen-talk.mp4` ga qo'yiladi | Auditoriya: foydalanuvchidan so'ralgan, boshqa javob bo'lmasa birinchi What If kabi made_for_kids=false |
+| 2-yan | **5 LITTLE CHICKS: Where Is Number 5?** `five-little-chicks.mp4`, Windsor 13:00 dan keyin | yangi: xotira sinovi "What changed?" (3-yanvarga) |
 
 "Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
 
