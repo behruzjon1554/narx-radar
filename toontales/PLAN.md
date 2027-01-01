@@ -28,6 +28,12 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 - Sarlavha (hamma videoda) yangi tomoshabinga ham tushunarli bo'ladi, qism raqami sarlavhada emas, tavsifda yoziladi.
 - Har bir qism oldingilarini ko'rmagan odamga ham tushunarli bo'lishi kerak.
 
+## Joriy qoidalar (1-yanvar 2027, eskilaridan ustun)
+- **Kanal faqat bolalar uchun** (foydalanuvchi, 1-yan): hamma yangi video bolalarga mo'ljallanadi va `made_for_kids=true`. Kattalar va o'smirlar uchun alohida videolar (Focus Test 2, xotira sinovi) rejadan olindi.
+- Kuniga 1 ta yuklash (Windsor, 13:00 da yangilanadi), to'g'ridan-to'g'ri public. Yuklashdan oldin action history tekshiriladi. Buffer ishlatilmaydi.
+- Har bir Short birinchi kadrdan savol bilan boshlanadi: tanla, top, sana. 15-20 soniya, gapsiz, tabiiy hayvon ovozlari, `SOFT=1` ko'rinish.
+- Ovoz va fayl har safar tekshiriladi, chiqqani `get_data` bilan tasdiqlanadi.
+
 ## Izohlar (foydalanuvchi 28-dek so'ragan)
 - Har kuni yangi izohlar o'qiladi (`comment_id`, `comment_text`, `comment_video_id`, `comment_reply_count`) va kanal nomidan qisqa, do'stona inglizcha javob yoziladi. Shaxsiy savol berilmaydi (tomoshabin bola bo'lishi mumkin).
 - Javobga kanalning boshqa bitta mos videosi qo'shiladi, har kimga har xil video va har xil matn. Bir xil matn yoki havola takrorlanmaydi (spam).
@@ -61,8 +67,9 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 29-dek | jo'jalar chiqmadi: Buffer bepul tarifda YouTube'ga avtomatik chiqarishni yopdi | **DON'T WAKE the Giant Rooster!**, chiqqan 13:03 (tG0IgkNiEck), Windsor |
 | 30-dek | "What If Your Hen Laid a GOLDEN EGG Every Day?" (OE_fW8Ico50, 13:01, umumiy auditoriya): foydalanuvchining boshqa Claude suhbati qo'ygan, bizniki emas | Windsor yuklashi shunga ketgan |
 | 31-dek | **GUESS WHO Is in the Gift! Happy New Year!**, chiqqan 13:25 (-DynIrp0Htc), Windsor | |
-| 1-yan 13:25 | **What If Your Hen Could TALK? 🐔 #shorts** (foydalanuvchi 31-dek tasdiqladi, ochiq). Fayl: foydalanuvchining Drive'ida `what_if_hen_could_talk_short.mp4`, sha256 edc622708dce46147aea3c01975efce0ad6e501ced82609e0c357a9b98098d6d; yuklash paytida `episodes/what-if-hen-talk.mp4` ga qo'yiladi | Auditoriya: foydalanuvchidan so'ralgan, boshqa javob bo'lmasa birinchi What If kabi made_for_kids=false |
-| 2-yan | **5 LITTLE CHICKS: Where Is Number 5?** `five-little-chicks.mp4`, Windsor 13:00 dan keyin | yangi: xotira sinovi "What changed?" (3-yanvarga) |
+| 1-yan 13:25 | **What If Your Hen Could TALK? 🐔 #shorts** (foydalanuvchi 31-dek tasdiqladi, ochiq). Fayl: foydalanuvchining Drive'ida `what_if_hen_could_talk_short.mp4`, sha256 edc622708dce46147aea3c01975efce0ad6e501ced82609e0c357a9b98098d6d; yuklash paytida `episodes/what-if-hen-talk.mp4` ga qo'yiladi | Auditoriya: **made_for_kids=true** (foydalanuvchi 1-yan: "YouTube har doimgidek bolalar uchun video qiladi") |
+| 2-yan | **5 LITTLE CHICKS: Where Is Number 5?** `five-little-chicks.mp4`, Windsor 13:00 dan keyin | |
+| 3-yan | yangi bolalar o'yini: soyani top "Whose shadow is this?" (momiq ko'rinish), 2-yanvargacha yasaladi | |
 
 "Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
 
