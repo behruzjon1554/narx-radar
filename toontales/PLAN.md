@@ -34,6 +34,13 @@ Har kuni 1 ta qism, 21:00 (Toshkent) da chiqadi. Yuklash 13:00 dan keyin (kunlik
 - Har bir Short birinchi kadrdan savol bilan boshlanadi: tanla, top, sana. 15-20 soniya, gapsiz, tabiiy hayvon ovozlari, `SOFT=1` ko'rinish.
 - Ovoz va fayl har safar tekshiriladi, chiqqani `get_data` bilan tasdiqlanadi.
 
+## Raqobatchilar (foydalanuvchi 1-yan so'ragan)
+- Yangi video g'oyasi tanlanishidan oldin bolalar kanallarida nima ko'p ko'rilayotgani qaraladi, o'sha **format** olinib, o'z personajlarimiz, hikoyamiz va kuyimiz bilan qilinadi. Qahramon, musiqa, sahna yoki sarlavha ko'chirilmaydi.
+- Haftada bir to'liq ko'rib chiqish (yakshanba), kunlik ishda qisqa qidiruv. Raqam faqat manbadan olinadi, taxmin qilinmaydi.
+- Cheklov: youtube.com va air.io bu muhitdan ochilmaydi, WebSearch ko'rish sonini ko'rsatmaydi. Aniq raqam uchun YouTube Data API kaliti kerak (www.googleapis.com tarmoqda ochiq), foydalanuvchiga taklif qilindi.
+- 1-yan holati: Lalafun (15,7 mln obunachi, foydalanuvchi yuborgan reelsda): "5 Little Ducks" 738 mln, "Old MacDonald" 413 mln, ikkalasi 2 yillik; sanash, rang, ferma hayvonlari. Shorts'da "Guess the animal" (soya + ovoz ishorasi, 3 soniya sanoq, ochilish) ko'p kanalda takrorlanadi, ko'rish soni noma'lum.
+- Xulosa: sanash va ranglar (jo'jalar, 2-yan), soya + ovoz bilan topish (3-yan) shu oqimga mos.
+
 ## Izohlar (foydalanuvchi 28-dek so'ragan)
 - Har kuni yangi izohlar o'qiladi (`comment_id`, `comment_text`, `comment_video_id`, `comment_reply_count`) va kanal nomidan qisqa, do'stona inglizcha javob yoziladi. Shaxsiy savol berilmaydi (tomoshabin bola bo'lishi mumkin).
 - Javobga kanalning boshqa bitta mos videosi qo'shiladi, har kimga har xil video va har xil matn. Bir xil matn yoki havola takrorlanmaydi (spam).
