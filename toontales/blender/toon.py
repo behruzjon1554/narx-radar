@@ -224,6 +224,9 @@ BP={'fur':dict(scale=26,st=.55,detail=3,stretch=(1,.22,1),dist=.03),'feather':di
 IRIS={'cat':(.10,.55,.16),'rac':(.55,.25,.06),'hen':(.35,.13,.04),'dad':(.9,.35,.02),'chick':(.10,.04,.02),'drg':(.02,.5,.75),'pen':(.08,.3,.8),'bab':(.08,.3,.8)}
 CM={}
 def charmat(kd):
+    if kd.startswith('sh_'):
+        if 'sil' not in CM:CM['sil']=emis('sil',(.0035,.002,.007))
+        return CM['sil']
     if kd not in CM:s=KIND.get(kd.split('_')[0],'feather');CM[kd]=pbr('ch_'+kd,(1,1,1),rough={'fur':.75,'feather':.65,'scale':.38}[s],sheen={'fur':.6,'feather':.35,'scale':.0}[s],coat=.25 if s=='scale' else 0,bp=None if SOFT and s!='scale' else BP[s],vcol=True)
     return CM[kd]
 eyeW=pbr('eyeW',(.93,.94,.96),.12,coat=1,emi=(.05,.05,.05));eyeB=pbr('eyeB',(.006,.005,.008),.08,coat=1);eyeH=emis('eyeH',(1,1,1),2.2);lidM=pbr('lid',(.02,.012,.02),.5)
@@ -291,6 +294,7 @@ def link(name,me,nid,sp=None):
     return o
 def addchar(j):
     ow=j['joint'];ch,part=ow.split('/');kd=kind(ch);ns=OWN.get(ow,[]);key=(kd,part)
+    if kd.startswith('sh_') and part.startswith(('eyes','pu')):return
     if part.startswith('eyes'):
         s=ns[0]['box'][0]/.3
         if key not in JM:
@@ -320,7 +324,7 @@ def addchar(j):
         if pr:
             big=part in('body','head');m=build(pr,.021 if big else .015 if part!='mouth' else .012,k=.055 if big else .03,name=ow);fu=furry(m,kd.split('_')[0],part,len(JM)) if SOFT and part!='mouth' and part!='jaw' and not part.startswith(('legs','brows')) else None
             if fu:fu.materials.append(charmat(kd));ms.append(fu)
-            m.materials.append(charmat(kd) if part!='mouth' else pbr('mouth',(.12,.008,.02),.35,coat=.5));ms.append(m)
+            m.materials.append(charmat(kd) if part!='mouth' or kd.startswith('sh_') else pbr('mouth',(.12,.008,.02),.35,coat=.5));ms.append(m)
         JM[key]=ms
     for m in JM[key]:link(ow,m,j['id'])
 # ---- qaysi narsalar kerak

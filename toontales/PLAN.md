@@ -74,9 +74,9 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 29-dek | jo'jalar chiqmadi: Buffer bepul tarifda YouTube'ga avtomatik chiqarishni yopdi | **DON'T WAKE the Giant Rooster!**, chiqqan 13:03 (tG0IgkNiEck), Windsor |
 | 30-dek | "What If Your Hen Laid a GOLDEN EGG Every Day?" (OE_fW8Ico50, 13:01, umumiy auditoriya): foydalanuvchining boshqa Claude suhbati qo'ygan, bizniki emas | Windsor yuklashi shunga ketgan |
 | 31-dek | **GUESS WHO Is in the Gift! Happy New Year!**, chiqqan 13:25 (-DynIrp0Htc), Windsor | |
-| 1-yan 13:25 | **What If Your Hen Could TALK? 🐔 #shorts** (foydalanuvchi 31-dek tasdiqladi, ochiq). Fayl: foydalanuvchining Drive'ida `what_if_hen_could_talk_short.mp4`, sha256 edc622708dce46147aea3c01975efce0ad6e501ced82609e0c357a9b98098d6d; yuklash paytida `episodes/what-if-hen-talk.mp4` ga qo'yiladi | Auditoriya: **made_for_kids=true** (foydalanuvchi 1-yan: "YouTube har doimgidek bolalar uchun video qiladi") |
+| 1-yan | **What If Your Hen Could TALK?**, chiqqan 13:25 (ruuUbTWucI0), made_for_kids=true, Windsor | |
 | 2-yan | **5 LITTLE CHICKS: Where Is Number 5?** `five-little-chicks.mp4`, Windsor 13:00 dan keyin | |
-| 3-yan | yangi bolalar o'yini: soyani top "Whose shadow is this?" (momiq ko'rinish), 2-yanvargacha yasaladi | |
+| 3-yan | **WHOSE SHADOW Is This? Pick 1, 2 or 3!** (soya teatri, `epshadow1.js`, `whose-shadow.mp4`), 1-yan chizildi | |
 
 "Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
 
@@ -121,3 +121,4 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 30-dek 13:30 | Jami 6922 (+81), 28 layk, 3 obunachi. Xo'roz 24 soatda 7, What If 25 daqiqada 68 | Tarqalmaganlarga Shorts lentasidan 0 ko'rish kelgan (faqat qidiruvdan). Oxirigacha ko'rish: ko'prik 115%, poyga 107%, tuxum 106%, Focus 79%, 1-qism 82%. Birinchi soniyada qolganlar: ko'prik 47%, poyga 42%, tuxum 38%, 1-qism 37%, Focus 34% |
 | 30-dek xulosa | "Tanla/top" o'yinlari 4 tadan 4 tasi tarqaldi, hikoyalar 4 tadan 1 tasi (1, 2, ajdarcha, xo'roz) | **Har bir Short savol bilan boshlanadi va tomoshabin tanlaydi yoki topadi.** Sof hikoya Short'lar to'xtatiladi. Yuklashdan oldin action history tekshiriladi: boshqa suhbat ham shu yagona yuklashni ishlatishi mumkin |
 | 31-dek 13:25 | Jami 8057 (+1135), 34 layk, 6 obunachi (+3). What If 24 soatda 1201 va 6 layk (umumiy auditoriya, ingliz ovozi bilan, 33 soniya); xo'roz 48 soatda 10 | Savol bilan boshlangan 5 tadan 5 tasi tarqaldi. 2-yanvar uchun: xotira sinovi "What changed?" (umumiy auditoriya, momiq ko'rinish). 1-yanvardagi uzun to'plam qoldirildi: qismlar 7 taga yetmadi, uzun video 3 kunda 6 ko'rish |
+| 1-yan 13:25 | Jami 9535 (+1478), 48 layk (+14), 5 obunachi. Sovg'a videosi 24 soatda 1421 va **15 layk** (rekord, bolalar uchun, momiq ko'rinish); xo'roz 13 | Savol bilan boshlangan 6 tadan 6 tasi tarqaldi. Har bir video ~1200-1500 da to'xtaydi: layk ko'paydi, lekin keyingi bosqichga o'tish uchun birinchi soniyada qolish 47% dan oshishi kerak |
