@@ -75,8 +75,10 @@ foydalanuvchi o'zi telefondan yuklashi mumkin. Seriyadagi 7 ta qism hisobiga kir
 | 30-dek | "What If Your Hen Laid a GOLDEN EGG Every Day?" (OE_fW8Ico50, 13:01, umumiy auditoriya): foydalanuvchining boshqa Claude suhbati qo'ygan, bizniki emas | Windsor yuklashi shunga ketgan |
 | 31-dek | **GUESS WHO Is in the Gift! Happy New Year!**, chiqqan 13:25 (-DynIrp0Htc), Windsor | |
 | 1-yan | **What If Your Hen Could TALK?**, chiqqan 13:25 (ruuUbTWucI0), made_for_kids=true, Windsor | |
-| 2-yan | **5 LITTLE CHICKS: Where Is Number 5?** `five-little-chicks.mp4`, Windsor 13:00 dan keyin | |
+| 2-yan | **5 LITTLE CHICKS: Where Is Number 5?**, chiqqan 13:26 (OkOprFtEUJ0), Windsor | |
 | 3-yan | **WHOSE SHADOW Is This? Pick 1, 2 or 3!** (soya teatri, `epshadow1.js`, `whose-shadow.mp4`), 1-yan chizildi | |
+| 4-yan | SINOV: 4 Ayyor pingvin `egg-thief-ep4-short.mp4` (eski ko'rinish). "Har uchinchisi tarqalmaydi" naqshi to'g'ri bo'lsa, kuchli video isrof bo'lmaydi | |
+| 5-yan | yangi savolli o'yin (yasaladi) | |
 
 "Kim yutadi?": `eprace1.js`, `audiorace1.py`, 15,9 s, g'olib 5 (jo'ja). Sarlavha: "Who Wins the Race? Pick 1-5! 🏁🐥 #shorts", bolalar uchun: ha.
 
@@ -122,3 +124,4 @@ Tartib: seriyaning har 7 ta qismi chiqqach, keyingi bo'sh kuni uzun video (o'yin
 | 30-dek xulosa | "Tanla/top" o'yinlari 4 tadan 4 tasi tarqaldi, hikoyalar 4 tadan 1 tasi (1, 2, ajdarcha, xo'roz) | **Har bir Short savol bilan boshlanadi va tomoshabin tanlaydi yoki topadi.** Sof hikoya Short'lar to'xtatiladi. Yuklashdan oldin action history tekshiriladi: boshqa suhbat ham shu yagona yuklashni ishlatishi mumkin |
 | 31-dek 13:25 | Jami 8057 (+1135), 34 layk, 6 obunachi (+3). What If 24 soatda 1201 va 6 layk (umumiy auditoriya, ingliz ovozi bilan, 33 soniya); xo'roz 48 soatda 10 | Savol bilan boshlangan 5 tadan 5 tasi tarqaldi. 2-yanvar uchun: xotira sinovi "What changed?" (umumiy auditoriya, momiq ko'rinish). 1-yanvardagi uzun to'plam qoldirildi: qismlar 7 taga yetmadi, uzun video 3 kunda 6 ko'rish |
 | 1-yan 13:25 | Jami 9535 (+1478), 48 layk (+14), 5 obunachi. Sovg'a videosi 24 soatda 1421 va **15 layk** (rekord, bolalar uchun, momiq ko'rinish); xo'roz 13 | Savol bilan boshlangan 6 tadan 6 tasi tarqaldi. Har bir video ~1200-1500 da to'xtaydi: layk ko'paydi, lekin keyingi bosqichga o'tish uchun birinchi soniyada qolish 47% dan oshishi kerak |
+| 2-yan 13:26 | Jami 9765 (+230), 49 layk, 5 obunachi. What If TALK 24 soatda **0** (savol bilan boshlangan, bolalar uchun), sovg'a 1555 | Savolli videolar endi 7 tadan 6 tasi. Tarqalmaganlar Shorts lentasiga umuman kirmagan (SHORTS manbasi 0). Shorts'lar tartibi: + - + + - + + - + + - : har ikki muvaffaqiyatdan keyin bittasi 0. Sababi noma'lum, tasodif bo'lishi mumkin. Bashorat: 2-yan +, 3-yan +, 4-yan - ; shu bilan tekshiriladi |
